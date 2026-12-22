@@ -1,0 +1,25 @@
+tag,apk_asset,checksum_lines,apk_digest,named_checksums,certificate_fingerprint,package_code_name,additional_ci_artifact,additional_sha256
+v6.6.0-live-hardening,637966639,2,match,includes CI-only item,match,match,11839879698,7059488443b1a2fb3c63e0ecef82da2b191c79d6ef05dc35541915a2ec7e2035
+v6.7.0-profit-gated-trailing,639324989,2,match,includes CI-only item,match,match,11871377262,444812dcea9c37a1eed0c5734528fbe57d9db4851b05b41d3479117102de6281
+v6.8.0-final-adaptive-forecast,642443389,2,match,includes CI-only item,match,match,11945036343,e4e6581ffee293fa57b1b5a932b9ddd1294dc56cb370dd3d7bde194c263e300a
+v6.9.0-production-learning,644522006,2,match,includes CI-only item,match,match,11992920204,cfc83399392eb77d137d2c25f2a535a78ba8ce630eee2ccea975ade5c7b648b3
+v7.0.0-major-long-engine,652827422,2,match,includes CI-only item,match,match,12129635671,0593f70aaa43e11e3d403b69b668ad8db2fb88cf7d4dea51737ef74fd0d70408
+v7.1.0-trailing-gtt-recovery,655331699,0,no file,no file,no file,no file,,
+v7.2.0-marketwide-forecast,655333429,2,match,includes CI-only item,match,match,12164224720,f872b33711ad9d6289903c4df4d79700c69bdf4ff7ce1e244b49384f1ce3e1f5
+v7.3.0-resilient-forecast,665812775,2,match,includes CI-only item,match,match,12425094125,fd226e6a8988178f7ecb0bf28fc250617f70ff36b0a42655f57f2dacca08c56e
+v7.5.9-continuous-monitor,666108408,1,match,match,match,match,,
+v7.6.0-portfolio-monitor,666209348,1,match,match,match,match,,
+v7.6.1-fixed-parallel-entry,668147233,1,match,match,match,match,,
+v7.6.2-fixed-priority,668157541,1,match,match,match,match,,
+v7.6.3-preopen-warmup,668185637,1,match,match,match,match,,
+v7.6.4-persistent-trailing,668223240,1,match,match,match,match,,
+v7.6.5-fixed-production-priority,668343483,1,match,match,match,match,,
+v7.6.6-fixed-api-budget,668353257,1,match,match,match,match,,
+v7.6.7-direct-auto-buy,668423877,1,match,match,match,match,,
+v7.6.8-api-governed-positive-transfer,668496840,1,match,match,match,match,,
+v7.6.9-hot-data-forecast-uplift,668952993,1,match,match,match,match,,
+v7.7.0-market-priority-reliability,669061330,1,match,match,match,match,,
+v7.7.1-deep-telemetry,669215293,1,match,match,match,match,,
+v7.7.2-universal-positive-replay,669340071,1,match,match,match,match,,
+multify-quickbuy-v1.0.0,704593734,1,match,match,no file,no file,,
+v7.7.3-order-first-fixed-notify,727257145,1,match,match,match,match,,
