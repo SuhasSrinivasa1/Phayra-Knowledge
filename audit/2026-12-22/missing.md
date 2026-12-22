@@ -18,6 +18,21 @@ Please provide the items below privately, in original form where possible. Use a
 | Dec 15 morning v9.0.81 | 55 entries | 0c7fc6d30039a262279876910486b20818537b517ed377e47dc93d11c36386bd |
 | Dec 15 afternoon v9.0.83 | 56 entries | 9af06a4622176d6e3d150ec2459dce2fceeae5336b7e3bbb419eb704ab506b45 |
 
+### Other exact filenames found in the historical sources
+
+Please look for these original archives in addition to the items above. A name is a search hint. Keep renamed or numbered copies until their bytes have been compared.
+
+| Dates | Filenames |
+|---|---|
+| Oct 19–21 | MultifyTraderPro-logs-v7.1.0-trailing-gtt-recovery-debug-20261019-104424.zip, MultifyTraderPro-logs-v7.2.0-marketwide-forecast-debug-20261019-221846.zip, MultifyTraderPro-logs-v7.3.2-resilient-forecast-health-debug-20261021-115148.zip |
+| Nov 16–17 | MultifyTraderPro-logs-v9.0.3-fixed-60pct-account-quota-test-debug-20261116-120912.zip, MultifyTraderPro-logs-v9.0.4-fixed-independent-recovery-test-debug-20261116-134612.zip, plus Nov 17 exports at about 10:18, 12:11 and 13:04 IST |
+| Nov 19 | MultifyTraderPro-logs-v9.0.17-working-range-evidence-debug-20261119-105440.zip and MultifyTraderPro-logs-v9.0.18-operator-clarity-debug-20261119-135934.zip |
+| Nov 20 | MultifyTraderPro-logs-v9.0.20-working-range-debug-20261120-102011.zip, along with the later replay and its contributing originals |
+| Nov 23 | Phayra-v9036-eod-largecap-diagnostics (3).zip, earlier copies and the actual v9.0.40 export if any. The (3) manifest was reported to identify v9.0.39. |
+| Dec 16 | Phayra-2026-12-16-daily-diagnostics (2).zip and every different morning or afternoon capture |
+
+Please include redacted protection and execution statements for Nov 9, 12, 19 and the early Nov 20 window, plus the Nov 12 v8.3.18–20 exports. See [overlap and incident notes](evidence/recovered-history.md). Earlier project sources also reference Multify-TraderPro-v4.5.0-live-gateway-source.zip, Phayra-Alpha-Mac.zip and Phayra-Desktop-v10.1.0.zip. If separately distributed, supply the originals or SHA-256 to distinguish them from Git and CI. Include any retained complete .ci-v781 input and v7.5.1 secondary history seed if separately available. Do not send any key material or files containing credentials.
+
 ## Priority 2 — active Mac
 
 - The installed v10.1.13 source-only file hash list and changes from the pinned archive. The full installer associated with SHA-256 72570883bfc192b708b18e9782d2e80813f92f074c0c826ff56b91055db0c83d and any retained interim v10.1.x sources, especially evidence for .1, .2 and .12 if these builds existed.

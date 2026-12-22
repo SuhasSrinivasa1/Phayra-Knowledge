@@ -18,6 +18,8 @@ All dates are in 2026. Times are IST. Preserve the [source corpus](https://githu
 | 10.0.3, Dec 16 through 09:37 | 242 Range evaluations, 70 symbols, zero qualifiers. 156 Candle deferrals. 2,319 Alpha calls, zero recorded 429. | Morning report cited by the v10.0.6 note. No strategy verdict. |
 | Dec 16 pre-10.0.8, about 11:11–12:46 | 16/21 completed, 4 deferrals and one suppressed start. Median 220.8s, p90 260.1s, spacing 239.7s. Two same-symbol calls still unresolved. 2,743 Alpha requests, 4 LTP 429s, zero orders. | Use the pre-change cohort. A file named for v10.0.8 cannot prove post-change performance. Last sweep aborted at 38/73 batches. No full afternoon. |
 
+See the [additional session and branch evidence](../evidence/recovered-history.md) for earlier observations, two cumulative reports on November 19 and the overlapping November 23 windows.
+
 ## Working Range
 
 The [December 11 event rows](https://github.com/SuhasSrinivasa1/Multify/blob/204496cd253eae52bc795e1cc4700cdf2112b173/docs/learning/benchmarks/working-range-events.csv) support a limited independent check. [Seven confirmation windows](range-windows.csv) recompute 11 matured events, 6 target-first, 3 stop-first and 2 unresolved at 60 minutes. Recalculated mean net +0.099131% at ideal thresholds falls to −0.065268% with adverse stop sampling. The full-session sampled-state column has 7/3/1 instead. Do not substitute one horizon for the other.
@@ -38,7 +40,7 @@ The Fixed-to-Range transfer study is a third population. It applied a hypothetic
 | Non-trading | 20 / 500 | 12 / 360 local |
 | Historical candles | No separate rate established by these tables | Budget constants 4 / 180. GrowwHistoricalThrottlePolicy separately enforces 1 / 45. |
 
-See engine/GrowwApiBudgetPolicy.kt, data/network/GrowwHistoricalThrottlePolicy.kt and BrokerWireAuditInterceptor.kt at the [checked source](architecture.md). [Incident register](rate-limit-events.csv) preserves 29 reported time-specific observations, including coarse time-only rows. Missing cells mean unknown. Dates are not assigned from branch names. These are not all incident counts from all exports. No 429 causation or hidden quota inferred.
+See engine/GrowwApiBudgetPolicy.kt, data/network/GrowwHistoricalThrottlePolicy.kt and BrokerWireAuditInterceptor.kt at the [checked source](architecture.md). [Incident register](rate-limit-events.csv) preserves 49 reported time-specific observations, including coarse time-only rows. Missing cells mean unknown. Dates are not assigned from branch names. These are not all incident counts from all exports. No 429 causation or hidden quota inferred.
 
 - Use actual dispatches for demand. Exclude suppression, cache hits, local waits and retries that never left the process. Keep response failures and missing status separately. Concurrent wait totals can exceed elapsed time.
 - December 11 had 17,496 live, 3,816 historical, 1,160 non-trading and one authentication call. Recorded cache 0 hits / 21,312 misses. The three 429s occurred with recorded category counts 27, 73 and 4 in the preceding minute. December 14 reported 0 hits / 13,585 misses.

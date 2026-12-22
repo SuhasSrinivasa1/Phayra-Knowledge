@@ -9,9 +9,9 @@ time_ist,version_or_baseline,account,endpoint_or_type,recorded_load,count_basis,
 10:46,9.0.11,Alpha,Non-trading,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
 10:47,9.0.11,Alpha,Live,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
 10:52,9.0.11,Beta,Live,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
-2026-11-23 11:30:08,9.0.39,Alpha,LTP,37,live 60s including rejection,90,unknown,,unknown,unverified,Fix-Alignment-And-Scan-Button.txt
-2026-11-23 11:35:03,9.0.39,Beta,LTP,16,live 60s including rejection,90,unknown,,unknown,unverified,Fix-Alignment-And-Scan-Button.txt
-2026-11-23 11:36:23,9.0.39,Alpha,LTP,57,live 60s including rejection,300,unknown,,unknown,unverified,Fix-Alignment-And-Scan-Button.txt
+2026-11-23 11:30:08,9.0.39,Alpha,LTP,37,"live 60s including rejection, preceding 36",90,absent,,unknown,unverified,Fix-Alignment-And-Scan-Button.txt and docs/V9040_BETA_DETAIL_CAPACITY_GUARD.md
+2026-11-23 11:35:03,9.0.39,Beta,LTP,16,"live 60s including rejection, preceding 15",90,absent,,unknown,unverified,Fix-Alignment-And-Scan-Button.txt and docs/V9040_BETA_DETAIL_CAPACITY_GUARD.md
+2026-11-23 11:36:23,9.0.39,Alpha,LTP,57,"live 60s including rejection, preceding 56",300,absent,,unknown,unverified,Fix-Alignment-And-Scan-Button.txt and docs/V9040_BETA_DETAIL_CAPACITY_GUARD.md
 2026-12-11 10:14:32.021,9.0.69,Alpha,/v1/live-data/ltp,27,category 60s,90,absent,597,unknown,unverified,api-429-events.csv
 2026-12-11 11:04:06.685,9.0.69,Alpha,/v1/live-data/quote,73,category 60s,300,absent,81,unknown,unverified,api-429-events.csv
 2026-12-11 14:52:21.325,9.0.69,Alpha,/v1/holdings/user,4,category 60s,90,absent,676,unknown,unverified,api-429-events.csv
@@ -28,3 +28,23 @@ time_ist,version_or_baseline,account,endpoint_or_type,recorded_load,count_basis,
 2026-12-16 11:26:42,pre-10.0.8,Alpha,LTP,20,prior LTP 60s,,absent,1702,unknown,later sweep duration increased,v10.0.8-idle-polling-baseline.md
 2026-12-16 12:17:55,pre-10.0.8,Alpha,LTP,27,prior LTP 60s,,absent,2249,unknown,later sweep duration increased,v10.0.8-idle-polling-baseline.md
 2026-12-16 12:29:53,pre-10.0.8,Alpha,LTP,14,prior LTP 60s,,absent,4310,unknown,last sweep aborted,v10.0.8-idle-polling-baseline.md
+2026-11-12 11:10,8.3.18,Alpha,holdings,,,,unknown,,unknown,unverified,RELEASE_NOTES_v8.3.19.md
+2026-11-12 11:15,8.3.18,Alpha,positions,,,,unknown,,unknown,unverified,RELEASE_NOTES_v8.3.19.md
+2026-11-12 12:02,8.3.18,Alpha,GTT status,,,,unknown,,unknown,unverified,RELEASE_NOTES_v8.3.19.md
+2026-11-12 14:50,8.3.20,Alpha,LTP,48,local 60s,,unknown,,unknown,unverified,RELEASE_NOTES_v8.3.21.md
+2026-11-12 15:00,8.3.20,Alpha,LTP,41,local 60s,,unknown,,unknown,unverified,RELEASE_NOTES_v8.3.21.md
+2026-11-16 12:00:13,9.0.3,Alpha,quote,,,,unknown,,unknown,detail stopped at 8 of 48,docs/V904_INDEPENDENT_ALPHA_BETA_RECOVERY_VALIDATION.md
+2026-11-16 12:01:53,9.0.3,Alpha,LTP,,,300,absent,,unknown,following sweep 55.52 percent,docs/V904_INDEPENDENT_ALPHA_BETA_RECOVERY_VALIDATION.md
+2026-11-16 12:07:06,9.0.3,Alpha,LTP,,,900,absent,,unknown,following sweep 53.82 percent,docs/V904_INDEPENDENT_ALPHA_BETA_RECOVERY_VALIDATION.md
+2026-11-17 09:45:33,pre-9.0.7,Alpha,LTP,,,90,unknown,,unknown,blocked execution attempts during cooldown in this export,docs/V907_FIXED_AUTO_BUY_SAFE_RECOVERY.md
+2026-11-17 09:50:10,pre-9.0.7,Alpha,LTP,,,300,unknown,,unknown,blocked execution attempts during cooldown in this export,docs/V907_FIXED_AUTO_BUY_SAFE_RECOVERY.md
+2026-11-17 10:05:34,pre-9.0.7,Alpha,LTP,,,900,unknown,,unknown,blocked execution attempts during cooldown in this export,docs/V907_FIXED_AUTO_BUY_SAFE_RECOVERY.md
+2026-11-17 ~12:58:31,9.0.8,Beta,quote,49,"rolling category at dispatch, account 50",,unknown,,unknown,unverified,docs/V909_DUAL_WINDOW_API_GOVERNOR_AND_QUALITY_RESEARCH.md
+2026-11-19 09:41:58,9.0.17,Beta,quote,,,,unknown,,unknown,unverified,RELEASE_NOTES_v9.0.18_OPERATOR.md
+2026-11-19 09:42:03,9.0.17,Alpha,holdings,,,,unknown,,unknown,unverified,RELEASE_NOTES_v9.0.18_OPERATOR.md
+2026-11-19 09:42:12,9.0.17,Alpha,LTP,,,,unknown,,unknown,unverified,RELEASE_NOTES_v9.0.18_OPERATOR.md
+2026-11-19 10:05:26,9.0.17,Beta,LTP,,,,unknown,,unknown,unverified,RELEASE_NOTES_v9.0.18_OPERATOR.md
+2026-11-23 11:45:02,9.0.39,Alpha,LTP,11,preceding live 60s,900,absent,,unknown,unverified,docs/V9040_BETA_DETAIL_CAPACITY_GUARD.md
+2026-11-23 11:46:58,9.0.39,Beta,LTP,8,preceding live 60s,300,absent,,unknown,unverified,docs/V9040_BETA_DETAIL_CAPACITY_GUARD.md
+2026-11-23 12:02:04,9.0.39,Alpha,LTP,6,preceding live 60s,3600,absent,,unknown,unverified,docs/V9040_BETA_DETAIL_CAPACITY_GUARD.md
+2026-11-23 13:08:05,9.0.39,Alpha,Quote,14,preceding live 60s,90,absent,,unknown,unverified,docs/V9040_BETA_DETAIL_CAPACITY_GUARD.md
