@@ -6,6 +6,8 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 [Evidence still needed](audit/2026-12-22/missing.md) · [Acceptance and platform parity](audit/2026-12-22/acceptance.md) · [Dated changes and maintenance](audit/2026-12-22/changes.md) · [Snapshot checksums](audit/2026-12-22/manifest.csv)
 
+**Latest website patch** · [v10.1.14 Context Lab TEST — hashes and verification](updates/2026-12-22-context-lab-patch.md)
+
 **Latest website evidence** · [22 December, 17:44 IST — session coverage, model results and strategy tests](updates/2026-12-22-session-review.md)
 
 **Earlier website evidence** · [22 December, 16:06 IST — lab comparison and model verification](updates/2026-12-22-1606-lab.md)
