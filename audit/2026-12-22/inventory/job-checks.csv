@@ -1,0 +1,93 @@
+run_id,job_id,job,result,failed_steps
+37721655003,113130442958,bootstrap-build,failure,Commit complete source tree
+38029939220,114148564216,verify-and-build,success,
+38771638661,116548663597,verify-and-build,success,
+39204201966,117903371580,verify-and-build,failure,Publish verified v7.1.0 assets / Publish build pointer
+39204256591,117903533951,verify-and-build,failure,Publish verified v7.1.0 assets
+39967768268,120462039723,verify-debug,success,
+40470449451,122076046236,android,failure,Android emulator cold-start crash smoke test
+42023983392,127233471328,verified-test-apk,success,
+42582170374,129043271779,verify-and-build,failure,Verify APK and package exact source
+42582175744,129043289992,verify-and-build,failure,Verify APK and package exact source
+42590553183,129070835262,verify-build,failure,Verify APK and package artifacts
+42590631355,129071094436,verify-build,failure,Verify APK and package artifacts
+42590643244,129071133736,verify-build,failure,Verify APK and package artifacts
+42590657113,129071176938,verify-build,failure,Verify APK and package artifacts
+42590762973,129071518014,verify-build,failure,Verify APK and package artifacts
+42590878089,129071895217,verify-build,failure,Verify APK and package artifacts
+42618574051,129164528551,verify-build,failure,Verify APK and package artifacts
+42627615171,129195343511,verify-build,failure,Verify APK and package artifacts
+43050394209,130625577211,verify-build,success,
+43063747497,130673024948,verify-build,failure,Verify APK and package artifacts
+44511249403,135518396532,verify-build,success,
+45006952394,137160555130,verify-and-build,failure,Android unit tests and TEST APK
+45007084381,137160952554,verify-and-build,failure,Android unit tests and TEST APK
+45007183789,137161256729,verify-and-build,failure,Android unit tests and TEST APK
+45024071272,137213108881,verify-and-build,failure,Android unit tests and TEST APK
+45024103042,137213205913,verify-and-build,failure,Android unit tests and TEST APK
+45024252654,137213667035,verify-and-build,failure,Android unit tests and TEST APK
+45024257220,137213680794,verify-and-build,failure,Android unit tests and TEST APK
+45024261828,137213696562,verify-and-build,failure,Android unit tests and TEST APK
+45024282684,137213761696,verify-and-build,failure,Android unit tests and TEST APK
+45038496132,137257470019,verify-and-build,failure,"Package, certificate, app identity and integrity verification"
+45045185009,137278135336,verify-and-build,failure,Android unit tests and TEST APK
+45045261676,137278375134,verify-and-build,failure,Android unit tests and TEST APK
+45048599737,137288540149,verify-and-build,failure,Frozen Fixed and CNC production parity. manual-only MIS audit
+45051181166,137296426175,verify-and-build,failure,Android unit tests and TEST APK
+45051214325,137296524014,verify-and-build,failure,Android unit tests and TEST APK
+45119460530,137509648021,verify-and-build,failure,Android unit tests and TEST APK
+45119686889,137510374646,verify-and-build,failure,Android unit tests and TEST APK
+45119852544,137510885006,verify-and-build,failure,Android unit tests and TEST APK
+45119923350,137511108929,verify-and-build,failure,Frozen Fixed and CNC production parity. manual-only MIS audit
+45120036528,137511463477,verify-and-build,failure,Frozen Fixed and CNC production parity. manual-only MIS audit
+45135798991,137561644544,verify-and-build,failure,Frozen Fixed and CNC production parity. manual-only MIS audit
+45205743374,137800860631,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45205875736,137801352333,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45205934061,137801548423,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45206638188,137804034338,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45206650951,137804078392,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45206883337,137804895553,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45206892949,137804925856,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45206900026,137804950400,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45206902814,137804962299,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45217107027,137841123287,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45217176310,137841368632,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45217649412,137843026123,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45217662793,137843071904,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45225662950,137871327823,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45225679104,137871379991,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45225949599,137872343767,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45225964824,137872398041,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45225987465,137872479744,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+45226005166,137872540886,verify-and-build,failure,Android unit tests and assemble isolated TEST APK
+48711529440,149735758045,verify-and-build,success,
+48792582493,150009277688,verify,success,
+49339639218,151833829397,verify,success,
+49583931563,152690797375,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49583931563,152690797607,verify,success,
+49588119290,152697615107,verify,success,
+49588119290,152701030631,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49598991999,152736736384,verify,success,
+49598991999,152739488176,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49599107586,152737150190,verify,success,
+49599107586,152739734034,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49599344768,152738010090,verify,success,
+49599344768,152740682380,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49599344977,152738011328,verify,success,
+49599344977,152740701138,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49599521418,152738651300,verify,success,
+49599521418,152741836778,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49599521503,152738652426,verify,success,
+49599521503,152741393765,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49599582574,152738868588,verify,success,
+49599582574,152742081747,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49599972342,152740251565,verify,success,
+49599972342,152743147404,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49604394388,152756185503,verify,success,
+49604394388,152759431046,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49745385632,153243650141,verify,success,
+49745385632,153245590539,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49745707254,153244726159,verify,success,
+49745707254,153246424822,emulator-smoke,failure,Run reactivecircus/android-emulator-runner@v2
+49878506047,153707469022,verify,success,
+49878506047,153710139291,emulator-smoke,success,

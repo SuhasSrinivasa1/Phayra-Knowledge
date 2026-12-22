@@ -1,0 +1,249 @@
+version,tracks,evidence,declared_variants,verified_apk_hashes,other_apk_hashes,signers,source_zip_hashes_by_gradle,provenance_commits,ci_runs,version_codes,distinct_names
+1.0.0,QuickBuy,release + CI,1,1,0,1,0,1,1,1,1.0.0-multify-only 1.0.0-multify-only-debug
+1.0.0,Lite,source evidence only,1,0,0,0,0,0,0,10001,1.0.0-fixed-lite-test
+1.0.1,Lite,source evidence only,1,0,0,0,0,0,0,10002,1.0.1-fixed-lite-material3-replay-test
+4.0.0,Android,source evidence only,2,0,0,0,0,0,0,,4.0.0-final-vivo-y73 4.0.0-vivo-y73-final
+4.1.0,Android,source evidence only,1,0,0,0,0,0,0,,4.1.0-final-learning30
+4.2.0,Android,release note only,0,0,0,0,0,0,0,,RELEASE_NOTES_v4.2.0.md
+4.3.0,Android,source evidence only,1,0,0,0,0,0,0,,4.3.0-wave10-adaptive
+4.4.0,Android,source evidence only,1,0,0,0,0,0,0,,4.4.0-priority-fasttrack
+4.5.0,Android,CI,1,3,0,3,0,3,3,450,4.5.0-live-gateway 4.5.0-live-gateway-debug
+4.6.0,Android,CI,1,3,0,3,0,3,3,460,4.6.0-wave1-average-trailing-shadow 4.6.0-wave1-average-trailing-shadow-debug
+4.6.1,Android,CI,1,2,0,2,0,2,2,461,4.6.1-fixed-capital-no-averaging 4.6.1-fixed-capital-no-averaging-debug
+4.7.0,Android,CI,2,3,0,3,0,3,3,470,4.7.0-reference-ui-wave-pivot-fixed-capital 4.7.0-reference-ui-wave-pivot-fixed-capital-debug 4.7.0-wave1-average-trailing-fresh
+4.8.0,Android,CI,1,14,6,14,12,14,14,480,4.8.0-adaptive-direction-engine 4.8.0-adaptive-direction-engine-debug
+4.8.1,Android,CI,1,1,1,1,1,1,1,481,4.8.1-adaptive-direction-health-gated 4.8.1-adaptive-direction-health-gated-debug
+4.8.2,Android,CI,1,1,1,1,1,1,1,482,4.8.2-wave-averages-table 4.8.2-wave-averages-table-debug
+4.8.3,Android,CI,1,1,1,1,1,1,1,483,4.8.3-multify-dna-positive-research 4.8.3-multify-dna-positive-research-debug
+4.8.4,Android,CI,1,1,1,1,1,1,1,484,4.8.4-explicit-10-wave-averages 4.8.4-explicit-10-wave-averages-debug
+4.8.5,Android,CI,1,2,2,2,2,2,2,485,4.8.5-rolling-average-trail-arm 4.8.5-rolling-average-trail-arm-debug
+4.9.0,Android,CI,1,4,4,4,4,4,4,490,4.9.0-ui-information-architecture-redesign 4.9.0-ui-information-architecture-redesign-debug
+5.0.0,Android,CI,1,5,5,5,5,5,5,500,5.0.0-first-long-short-forecast 5.0.0-first-long-short-forecast-debug
+6.0.0,Android,CI,1,4,4,4,4,4,4,600,6.0.0-long-only-cnc-holdings 6.0.0-long-only-cnc-holdings-debug
+6.1.0,Android,CI,1,7,7,7,7,7,7,610,6.1.0-strict-long-holdings 6.1.0-strict-long-holdings-debug
+6.2.0,Android,CI,1,3,3,3,3,3,3,620,6.2.0-long-only-hot-arm 6.2.0-long-only-hot-arm-debug
+6.3.0,Android,CI,1,1,1,1,1,1,1,630,6.3.0-realized-adaptive-trail 6.3.0-realized-adaptive-trail-debug
+6.4.0,Android,CI,1,1,1,1,1,1,1,640,6.4.0-execution-telemetry-ui 6.4.0-execution-telemetry-ui-debug
+6.5.0,Android,CI,1,1,1,1,1,1,1,650,6.5.0-trailing-reconciliation 6.5.0-trailing-reconciliation-debug
+6.6.0,Android,release + CI,1,1,1,1,1,1,1,660,6.6.0-live-hardening 6.6.0-live-hardening-debug
+6.7.0,Android,release + CI,1,2,2,2,2,2,2,670,6.7.0-profit-gated-trailing 6.7.0-profit-gated-trailing-debug
+6.8.0,Android,release + CI,1,2,2,2,2,2,2,680,6.8.0-final-adaptive-forecast 6.8.0-final-adaptive-forecast-debug
+6.9.0,Android,release + CI,1,1,1,1,1,1,1,690,6.9.0-production-learning 6.9.0-production-learning-debug
+7.0.0,Android,release + CI,2,12,12,12,12,12,12,700,7.0.0-major-long-engine 7.0.0-major-long-engine-debug 7.0.0-major-production 7.0.0-major-production-debug
+7.1.0,Android,release + CI,1,7,7,7,7,7,7,710,7.1.0-trailing-gtt-recovery 7.1.0-trailing-gtt-recovery-debug
+7.2.0,Android,release + CI,1,3,3,3,3,3,3,720,7.2.0-marketwide-forecast 7.2.0-marketwide-forecast-debug
+7.3.0,Android,CI,1,1,1,1,1,1,1,730,7.3.0-resilient-forecast 7.3.0-resilient-forecast-debug
+7.3.1,Android,CI,1,10,5,10,5,5,10,731,7.3.1-resilient-forecast-restore 7.3.1-resilient-forecast-restore-debug
+7.3.2,Android,CI,1,9,3,9,4,4,9,732,7.3.2-resilient-forecast-health 7.3.2-resilient-forecast-health-debug
+7.3.3,Android,CI,1,40,10,40,11,11,40,733,7.3.3-uncapped-forecast 7.3.3-uncapped-forecast-debug
+7.4.0,Android,CI,1,46,10,46,11,11,46,740,7.4.0-forecast-autobuy 7.4.0-forecast-autobuy-debug
+7.4.1,Android,CI,1,45,9,45,10,10,45,741,7.4.1-forecast-gtt-autobuy 7.4.1-forecast-gtt-autobuy-debug
+7.5.0,Android,CI,1,24,4,24,4,4,24,750,7.5.0-fixed-engine 7.5.0-fixed-engine-debug
+7.5.1,Android,CI,1,59,9,59,11,11,59,751,7.5.1-fixed-embedded-history 7.5.1-fixed-embedded-history-debug
+7.5.2,Android,CI,1,15,2,15,3,3,15,752,7.5.2-fixed-min100-flex-wallet 7.5.2-fixed-min100-flex-wallet-debug
+7.5.3,Android,CI,1,37,6,37,7,7,37,753,7.5.3-fixed-1530-window 7.5.3-fixed-1530-window-debug
+7.5.4,Android,CI,1,24,4,24,5,5,24,754,7.5.4-final-fixed-v741-lock 7.5.4-final-fixed-v741-lock-debug
+7.5.5,Android,CI,1,13,2,13,3,3,13,755,7.5.5-fixed-reference-ui 7.5.5-fixed-reference-ui-debug
+7.5.6,Android,CI,1,12,2,12,3,3,12,756,7.5.6-fixed-asset-loader 7.5.6-fixed-asset-loader-debug
+7.5.7,Android,CI,1,13,2,13,3,3,13,757,7.5.7-fixed-low-latency-scan 7.5.7-fixed-low-latency-scan-debug
+7.5.8,Android,release + CI,1,6,1,6,2,3,6,758,7.5.8-fixed-s24-adaptive 7.5.8-fixed-s24-adaptive-debug
+7.5.9,Android,release + CI,1,5,0,5,2,2,5,759,7.5.9-continuous-monitor 7.5.9-continuous-monitor-debug
+7.6.0,Android,release + CI,1,5,0,5,1,1,5,760,7.6.0-portfolio-monitor 7.6.0-portfolio-monitor-debug
+7.6.1,Android,release + CI,1,27,0,27,6,6,27,761,7.6.1-fixed-parallel-entry 7.6.1-fixed-parallel-entry-debug
+7.6.2,Android,release + CI,1,5,0,5,1,1,5,762,7.6.2-fixed-priority 7.6.2-fixed-priority-debug
+7.6.3,Android,release + CI,1,5,0,5,1,1,5,763,7.6.3-preopen-warmup 7.6.3-preopen-warmup-debug
+7.6.4,Android,release + CI,1,22,0,22,5,5,22,764,7.6.4-persistent-trailing 7.6.4-persistent-trailing-debug
+7.6.5,Android,release + CI,1,27,0,27,7,7,27,765,7.6.5-fixed-production-priority 7.6.5-fixed-production-priority-debug
+7.6.6,Android,release + CI,1,5,0,5,2,2,5,766,7.6.6-fixed-api-budget 7.6.6-fixed-api-budget-debug
+7.6.7,Android,release + CI,1,5,0,5,1,1,5,767,7.6.7-direct-auto-buy 7.6.7-direct-auto-buy-debug
+7.6.8,Android,release + CI,1,4,0,4,1,1,4,768,7.6.8-api-governed-positive-transfer 7.6.8-api-governed-positive-transfer-debug
+7.6.9,Android,release + CI,1,4,0,4,1,1,4,769,7.6.9-hot-data-forecast-uplift 7.6.9-hot-data-forecast-uplift-debug
+7.7.0,Android,release + CI,1,4,0,4,1,1,4,770,7.7.0-market-priority-reliability 7.7.0-market-priority-reliability-debug
+7.7.1,Android,release + CI,1,4,0,4,1,1,4,771,7.7.1-deep-telemetry 7.7.1-deep-telemetry-debug
+7.7.2,Android,release + CI,1,7,0,7,2,2,7,772,7.7.2-universal-positive-replay 7.7.2-universal-positive-replay-debug
+7.7.3,Android,release + CI,2,21,0,21,6,6,21,773,7.7.3-fixed-delivery-latency 7.7.3-order-first-fixed-notify 7.7.3-order-first-fixed-notify-debug
+7.8.0,Android,source evidence only,1,0,0,0,0,0,0,,7.8.0-forecast-validation
+7.8.1,Android,CI,1,1,0,1,1,1,1,781,7.8.1-execution-safety 7.8.1-execution-safety-debug
+7.8.2,Android,CI,1,1,0,1,1,1,1,782,7.8.2-auth-recovery 7.8.2-auth-recovery-debug
+7.8.3,Android,CI,1,3,0,3,3,3,3,783,7.8.3-execution-recovery 7.8.3-execution-recovery-debug
+7.8.4,Android,CI,1,1,0,1,1,1,1,784,7.8.4-fixed-data-pipeline 7.8.4-fixed-data-pipeline-debug
+7.8.5,Android,CI,1,1,0,1,1,1,1,785,7.8.5-fixed-latency 7.8.5-fixed-latency-debug
+7.8.6,Android,CI,1,1,0,1,1,1,1,786,7.8.6-fixed-performance 7.8.6-fixed-performance-debug
+7.8.8,Android,CI,0,1,0,1,1,1,1,788,7.8.8-forecast-early-entry-debug
+7.8.9,Android,CI,0,1,0,1,1,1,1,789,7.8.9-forecast-growing-reference-debug
+7.9.0,Android,CI,0,1,0,1,1,1,1,790,7.9.0-forecast-entry-intelligence-debug
+7.9.1,Android,CI,0,1,0,1,1,1,1,791,7.9.1-app-owned-sell-only-debug
+7.9.2,Android,CI,0,1,0,1,1,1,1,792,7.9.2-forecast-discovery-speed-debug
+7.9.3,Android,CI,0,2,0,2,2,2,2,793,7.9.3-dex-verifier-fix-debug
+7.9.4,Android,CI,0,2,0,2,2,2,2,794,7.9.4-five-minute-shared-data-debug
+7.9.5,Android,CI,0,2,0,2,2,2,2,795,7.9.5-forecast-one-minute-debug
+7.9.6,Android,CI,0,2,0,2,2,2,2,796,7.9.6-fixed-history-forecast-fairness-debug
+7.9.7,Android,CI,0,4,0,4,4,4,4,797,7.9.7-fixed-cache-broker-recovery-debug 7.9.7-fixed-reuse-arm-forecast-retry-debug
+7.9.8,Android,CI,0,1,0,1,1,1,1,798,7.9.8-fixed-priority-broker-safety-debug
+7.9.9,Android,CI,0,3,0,3,3,3,3,799,7.9.9-fixed-preserve-forecast-research-debug
+7.9.10,Android,CI,0,1,0,1,1,1,1,7910,7.9.10-auto-buy-readiness-guards-debug
+7.9.11,Android,CI,0,2,0,2,2,2,2,7911,7.9.11-common-minus-one-stop-debug 7.9.11-common-minus-two-stop-debug
+7.9.12,Android,CI,0,1,0,1,1,1,1,7912,7.9.12-fixed-shadow-nonblocking-factors-debug
+7.9.13,Android,CI,0,1,0,1,1,1,1,7913,7.9.13-forecast-capacity-fixed-history-debug
+7.9.14,Android,CI,0,1,0,1,1,1,1,7914,7.9.14-learning-restore-io-debug
+7.9.15,Android,CI,0,1,0,1,1,1,1,7915,7.9.15-fixed-first-api-scheduler-debug
+7.9.16,Android,CI,0,1,0,1,1,1,1,7916,7.9.16-alpha-beta-research-debug
+7.9.17,Android,CI,1,2,0,2,2,2,2,7917,7.9.17-fixed-first-async-hub 7.9.17-fixed-first-async-hub-debug
+7.9.18,Android,CI,1,8,0,8,8,8,8,7918,7.9.18-fixed-entry-quality-forecast-recovery 7.9.18-fixed-entry-quality-forecast-recovery-debug
+7.9.19,Android,CI,1,2,0,2,2,2,2,7919,7.9.19-beta-research-multipeak-fixed-protected 7.9.19-beta-research-multipeak-fixed-protected-debug
+7.9.20,Android,CI,2,5,0,5,5,5,5,7920,7.9.20-gtt-net-trail-fixed-forecast-diagnostics 7.9.20-gtt-net-trail-fixed-forecast-diagnostics-debug 7.9.20-net-profit-sell-reconciliation-pre-spike-quality 7.9.20-net-profit-sell-reconciliation-pre-spike-quality-debug
+7.9.21,Android,CI,1,2,0,2,2,2,2,7921,7.9.21-prespike-forecast-calibration-gtt-safe-monitor 7.9.21-prespike-forecast-calibration-gtt-safe-monitor-debug
+7.9.22,Android,CI,1,1,0,1,1,1,1,7922,7.9.22-fixed-guardrails-forecast-calibration-gtt-safe 7.9.22-fixed-guardrails-forecast-calibration-gtt-safe-debug
+7.9.23,Android,CI,1,1,0,1,1,1,1,7923,7.9.23-research-visibility-confirmation-safety 7.9.23-research-visibility-confirmation-safety-debug
+7.9.24,Android,CI,1,1,0,1,1,1,1,7924,7.9.24-fixed-section-forecast-fairness 7.9.24-fixed-section-forecast-fairness-debug
+7.9.25,Android,CI,1,1,0,1,1,1,1,7925,7.9.25-alpha-ltp-replay-fixed-confirmation 7.9.25-alpha-ltp-replay-fixed-confirmation-debug
+7.9.26,Android,CI,1,1,0,1,1,1,1,7926,7.9.26-forecast-calibration-close-safe 7.9.26-forecast-calibration-close-safe-debug
+7.9.27,Android,CI,1,1,0,1,1,1,1,7927,7.9.27-fixed-restore-fast-forecast-visible 7.9.27-fixed-restore-fast-forecast-visible-debug
+7.9.28,Android,CI,1,1,0,1,1,1,1,7928,7.9.28-forecast-news-archive 7.9.28-forecast-news-archive-debug
+7.9.29,Android,CI,1,1,0,1,1,1,1,7929,7.9.29-beta-multify-positive-capture 7.9.29-beta-multify-positive-capture-debug
+7.9.30,Android,CI,1,1,0,1,1,1,1,7930,7.9.30-forecast-replay-candle-fix 7.9.30-forecast-replay-candle-fix-debug
+7.9.31,Android,CI,1,1,0,1,1,1,1,7931,7.9.31-fixed-v791-input-restored 7.9.31-fixed-v791-input-restored-debug
+7.9.32,Android,CI,1,2,0,2,2,2,2,7932,7.9.32-nse-news-early-learning 7.9.32-nse-news-early-learning-debug
+7.9.33,Android,CI,1,1,0,1,1,1,1,7933,7.9.33-univest-sameday-48-learning 7.9.33-univest-sameday-48-learning-debug
+7.9.34,Android,CI,1,1,0,1,1,1,1,7934,7.9.34-news-learning-cooldown-fix 7.9.34-news-learning-cooldown-fix-debug
+7.9.35,Android,CI,1,1,0,1,0,1,1,7935,7.9.35-price-band-fixed-shadow 7.9.35-price-band-fixed-shadow-debug
+7.9.36,Android,CI,1,1,0,1,0,1,1,7936,7.9.36-alpha-idle-fixed-shadow-depth 7.9.36-alpha-idle-fixed-shadow-depth-debug
+7.9.37,Android,CI,1,2,0,2,0,2,2,7937,7.9.37-news-price-broker-safety 7.9.37-news-price-broker-safety-debug
+7.9.38,Android,CI,1,4,0,4,0,4,4,7938,7.9.38-forecast-news-shadow-audit 7.9.38-forecast-news-shadow-audit-debug
+7.9.40,Android,CI,1,1,0,1,0,1,1,7940,7.9.40-protected-parallel-buy-trail 7.9.40-protected-parallel-buy-trail-debug
+7.9.41,Android,CI,1,1,0,1,1,1,1,7941,7.9.41-api-headroom-fixed-15m-trail 7.9.41-api-headroom-fixed-15m-trail-debug
+7.9.42,Android,CI,1,3,0,3,3,3,3,7942,7.9.42-univest-multify-learning 7.9.42-univest-multify-learning-debug
+7.9.43,Android,CI,1,3,0,3,3,3,3,7943,7.9.43-decision-evidence-journal 7.9.43-decision-evidence-journal-debug
+7.9.44,Android,CI,1,2,0,2,2,2,2,7944,7.9.44-fixed-api-protection-latency 7.9.44-fixed-api-protection-latency-debug
+8.0.0,Android,CI,1,13,0,13,13,13,13,8000,8.0.0-fixed-early-intelligence-major-test 8.0.0-fixed-early-intelligence-major-test-debug
+8.0.1,Android,CI,1,1,0,1,1,1,1,8010,8.0.1-forecast-univest-recovery-test 8.0.1-forecast-univest-recovery-test-debug
+8.0.2,Android,CI,1,6,0,6,6,6,6,8020,8.0.2-reliability-early-intelligence-test 8.0.2-reliability-early-intelligence-test-debug
+8.0.3,Android,CI,1,2,0,2,2,2,2,8030,8.0.3-fixed-execution-evidence-test 8.0.3-fixed-execution-evidence-test-debug
+8.0.4,Android,CI,1,5,0,5,5,5,5,8040,8.0.4-fixed-speed-candidate-watch-test 8.0.4-fixed-speed-candidate-watch-test-debug
+8.0.5,Android,CI,1,7,0,7,7,7,7,8050,8.0.5-fixed-peak-entry-safety-test 8.0.5-fixed-peak-entry-safety-test-debug
+8.0.6,Android,CI,1,6,0,6,6,6,6,8060,8.0.6-fixed-repeat-requalification-test 8.0.6-fixed-repeat-requalification-test-debug
+8.0.7,Android,CI,1,2,0,2,2,2,2,8070,8.0.7-gtt-protection-ui-test 8.0.7-gtt-protection-ui-test-debug
+8.1.0,Android,CI,1,3,0,3,3,3,3,8100,8.1.0-early-conviction-dual-lane-test 8.1.0-early-conviction-dual-lane-test-debug
+8.2.0,Android,CI,1,1,0,1,1,1,1,8200,8.2.0-fast-fixed-only-test 8.2.0-fast-fixed-only-test-debug
+8.3.0,Android,CI,1,1,0,1,1,1,1,8300,8.3.0-fixed-alpha-beta-dual-data-test 8.3.0-fixed-alpha-beta-dual-data-test-debug
+8.3.1,Android,CI,1,3,0,3,3,3,3,8310,8.3.1-muhurat-fixed-reliability-test 8.3.1-muhurat-fixed-reliability-test-debug
+8.3.2,Android,CI,1,4,0,4,4,4,4,8320,8.3.2-nse-preopen-muhurat-test 8.3.2-nse-preopen-muhurat-test-debug
+8.3.3,Android,CI,1,1,0,1,1,1,1,8330,8.3.3-fixed-90s-scan-only-test 8.3.3-fixed-90s-scan-only-test-debug
+8.3.4,Android,CI,1,2,0,2,2,2,2,8340,8.3.4-fixed-full-evidence-test 8.3.4-fixed-full-evidence-test-debug
+8.3.5,Android,CI,3,11,0,11,11,8,11,8350,8.3.5-circuit-aware-buy 8.3.5-circuit-aware-buy-debug 8.3.5-five-percent-hard-stop-test 8.3.5-five-percent-hard-stop-test-debug 8.3.5-hard-stop-5pct-test 8.3.5-hard-stop-5pct-test-debug
+8.3.6,Android,CI,2,3,0,3,3,2,3,8360,8.3.6-circuit-limit-protection-test 8.3.6-circuit-limit-protection-test-debug 8.3.6-gtt-reconciliation-wallet 8.3.6-gtt-reconciliation-wallet-debug
+8.3.7,Android,CI,2,3,0,3,3,2,3,8370,8.3.7-fixed-baseline-gtt-recovery-test 8.3.7-fixed-baseline-gtt-recovery-test-debug 8.3.7-fixed-scan-diagnostics 8.3.7-fixed-scan-diagnostics-debug
+8.3.8,Android,CI,1,2,0,2,2,1,2,8380,8.3.8-execution-cooldown-performance 8.3.8-execution-cooldown-performance-debug
+8.3.9,Android,CI,2,8,0,8,6,4,8,8390,8.3.9-budget-only-api-cooldown-audit 8.3.9-budget-only-api-cooldown-audit-debug 8.3.9-fixed-api-efficiency-wallet-free 8.3.9-fixed-api-efficiency-wallet-free-debug
+8.3.10,Android,CI,1,1,0,1,1,1,1,8391,8.3.10-fixed-auto-buy-new-signals-only 8.3.10-fixed-auto-buy-new-signals-only-debug
+8.3.11,Android,CI,1,7,0,7,1,7,7,8392,8.3.11-fixed-auto-buy-independent-recovery 8.3.11-fixed-auto-buy-independent-recovery-debug
+8.3.12,Android,CI,1,4,0,4,4,4,4,8393,8.3.12-fixed-late-entry-guard-final 8.3.12-fixed-late-entry-guard-final-debug
+8.3.13,Android,CI,2,9,0,9,9,9,9,8394,8.3.13-unified-api-performance-final 8.3.13-unified-api-performance-final-debug 8.3.13-unified-fixed-api-readiness 8.3.13-unified-fixed-api-readiness-debug
+8.3.14,Android,CI,1,2,0,2,1,2,2,8395,8.3.14-independent-accounts-fixed-parity 8.3.14-independent-accounts-fixed-parity-debug
+8.3.15,Android,CI,1,1,0,1,1,1,1,8396,8.3.15-adaptive-dual-account-fixed 8.3.15-adaptive-dual-account-fixed-debug
+8.3.16,Android,CI,1,2,0,2,1,2,2,8397,8.3.16-account-telemetry-fixed-benchmark 8.3.16-account-telemetry-fixed-benchmark-debug
+8.3.17,Android,CI,2,7,0,7,7,7,7,8398,8.3.17-accuracy-api-cooldown-logs 8.3.17-accuracy-api-cooldown-logs-debug 8.3.17-accuracy-api-stability-shadow 8.3.17-accuracy-api-stability-shadow-debug
+8.3.18,Android,CI,1,2,0,2,1,2,2,8399,8.3.18-export-research-stability 8.3.18-export-research-stability-debug
+8.3.19,Android,CI,2,2,0,2,2,2,2,8400,8.3.19-alpha-quote-account-pacing 8.3.19-alpha-quote-account-pacing-debug 8.3.19-api-throttle-reliability 8.3.19-api-throttle-reliability-debug
+8.3.20,Android,CI,1,1,0,1,1,1,1,8401,8.3.20-rolling-research-history-stability 8.3.20-rolling-research-history-stability-debug
+8.3.21,Android,CI,1,1,0,1,1,1,1,8402,8.3.21-primary-carry-entry-timing-stability 8.3.21-primary-carry-entry-timing-stability-debug
+8.3.22,Android,CI,1,2,0,2,2,2,2,8403,8.3.22-pattern-research-timing 8.3.22-pattern-research-timing-debug
+8.3.23,Android,CI,1,1,0,1,1,1,1,8404,8.3.23-fixed-pipeline-reliability 8.3.23-fixed-pipeline-reliability-debug
+8.3.24,Android,CI,1,3,0,3,0,3,3,8405,8.3.24-adaptive-timeframe-shadow 8.3.24-adaptive-timeframe-shadow-debug
+8.3.25,Android,CI,1,1,0,1,0,1,1,8406,8.3.25-fixed-v8319-selection-parity 8.3.25-fixed-v8319-selection-parity-debug
+8.3.26,Android,CI,1,1,0,1,0,1,1,8407,8.3.26-latency-5m-afterclose-shadow 8.3.26-latency-5m-afterclose-shadow-debug
+8.3.27,Android,CI,1,1,0,1,0,1,1,8408,8.3.27-fixed-single-worker-attribution 8.3.27-fixed-single-worker-attribution-debug
+8.3.28,Android,CI,1,1,0,1,0,1,1,8409,8.3.28-hard-stop-minus-2 8.3.28-hard-stop-minus-2-debug
+9.0.0,Android,CI,1,4,0,4,0,4,4,9000,9.0.0-master-strategy-validation 9.0.0-master-strategy-validation-debug
+9.0.1,Android,CI,1,3,0,3,0,2,3,9001,9.0.1-candle-recovery-beta-sweep 9.0.1-candle-recovery-beta-sweep-debug
+9.0.2,Android,CI,1,2,0,2,0,1,2,9002,9.0.2-fixed-dual-account-speed-test 9.0.2-fixed-dual-account-speed-test-debug
+9.0.3,Android,CI,1,4,0,4,0,2,4,9003,9.0.3-fixed-60pct-account-quota-test 9.0.3-fixed-60pct-account-quota-test-debug
+9.0.4,Android,CI,1,5,0,5,0,3,5,9004,9.0.4-fixed-independent-recovery-test 9.0.4-fixed-independent-recovery-test-debug
+9.0.5,Android,CI,1,2,0,2,0,1,2,9005,9.0.5-fixed-split-data-routing-test 9.0.5-fixed-split-data-routing-test-debug
+9.0.6,Android,CI,1,9,0,9,0,6,9,9006,9.0.6-api-recovery-research-integrity-test 9.0.6-api-recovery-research-integrity-test-debug
+9.0.7,Android,CI,1,15,0,15,0,9,15,9007,9.0.7-fixed-auto-buy-safe-recovery-test 9.0.7-fixed-auto-buy-safe-recovery-test-debug
+9.0.8,Android,CI,2,4,0,4,0,2,4,9008,9.0.8-beta-first-fixed-auto-buy-timing-test 9.0.8-beta-first-fixed-auto-buy-timing-test-debug 9.0.8-fixed-scan-timing-guardrail-shadow-test 9.0.8-fixed-scan-timing-guardrail-shadow-test-debug
+9.0.9,Android,CI,1,2,0,2,0,1,2,9009,9.0.9-dual-window-api-governor-test 9.0.9-dual-window-api-governor-test-debug
+9.0.10,Android,CI,1,2,0,2,0,1,2,9010,9.0.10-univest-alpha-fixed-toggle-test 9.0.10-univest-alpha-fixed-toggle-test-debug
+9.0.11,Android,CI,1,12,0,12,0,6,12,9011,9.0.11-protection-capital-timing-test 9.0.11-protection-capital-timing-test-debug
+9.0.12,Android,CI,2,2,0,2,0,1,2,9012,9.0.12-monitor-reconcile-hardstop-3pct-test 9.0.12-protection-gtt-minus3-fix 9.0.12-protection-gtt-minus3-fix-debug
+9.0.13,Android,CI,1,6,0,6,0,4,6,9013,9.0.13-recommendation-consumption-fix 9.0.13-recommendation-consumption-fix-debug
+9.0.14,Android,CI,1,2,0,2,0,1,2,9014,9.0.14-protection-discovery-pacing-fix 9.0.14-protection-discovery-pacing-fix-debug
+9.0.15,Android,CI,1,4,0,4,0,2,4,9015,9.0.15-nse-master-recovery 9.0.15-nse-master-recovery-debug
+9.0.16,Android,CI,2,12,0,12,0,6,12,9016,9.0.16-beta-recovery-prefetch 9.0.16-beta-recovery-prefetch-debug 9.0.16-beta-sweep-recovery 9.0.16-beta-sweep-recovery-debug
+9.0.17,Android,CI,1,2,0,2,0,1,2,9017,9.0.17-working-range-evidence 9.0.17-working-range-evidence-debug
+9.0.18,Android,CI,2,14,0,14,0,8,14,9018,9.0.18-operator 9.0.18-operator-clarity 9.0.18-operator-clarity-debug 9.0.18-operator-debug
+9.0.19,Android,CI,1,5,0,5,0,3,5,9019,9.0.19-recommendation-evidence 9.0.19-recommendation-evidence-debug
+9.0.20,Android,CI,1,8,0,8,0,6,8,9020,9.0.20-working-range 9.0.20-working-range-debug
+9.0.21,Android,CI,1,47,0,47,0,28,47,9021,9.0.21-working-range-auto-buy 9.0.21-working-range-auto-buy-debug
+9.0.22,Android,CI,1,2,0,2,0,1,2,9022,9.0.22-working-range-target-stop-momentum 9.0.22-working-range-target-stop-momentum-debug
+9.0.23,Android,CI,2,5,0,5,0,3,5,9023,9.0.23-working-range-entry-band-scan-performance 9.0.23-working-range-entry-band-scan-performance-debug 9.0.23-working-range-execution-range 9.0.23-working-range-execution-range-debug
+9.0.24,Android,CI,1,2,0,2,0,1,2,9024,9.0.24-fixed-peak-entry-safety 9.0.24-fixed-peak-entry-safety-debug
+9.0.25,Android,CI,1,3,0,3,0,2,3,9025,9.0.25-working-range-always-on-research 9.0.25-working-range-always-on-research-debug
+9.0.26,Android,CI,2,6,0,6,0,5,6,9026,9.0.26-independent-fixed-wr-minus1-opening-watch 9.0.26-independent-fixed-wr-minus1-opening-watch-debug 9.0.26-working-range-opening 9.0.26-working-range-opening-debug
+9.0.27,Android,source evidence only,1,0,0,0,0,0,0,,9.0.27-fixed-performance-architecture-TEST
+9.0.28,Android,source evidence only,1,0,0,0,0,0,0,,9.0.28-manual-nse-alpha-fixed-trail-TEST
+9.0.29,Android,source evidence only,1,0,0,0,0,0,0,,9.0.29-manual-buy-sell-mis-short-TEST
+9.0.30,Android,source evidence only,1,0,0,0,0,0,0,,9.0.30-all-engines-mis-intraday-TEST
+9.0.31,Android,source evidence only,1,0,0,0,0,0,0,,9.0.31-safe-reconciliation-api-TEST
+9.0.32,Android,source evidence only,1,0,0,0,0,0,0,,9.0.32-suhas-shree-manual-long-short-TEST
+9.0.33,Android,CI,2,19,0,19,0,19,19,9033,9.0.33-large-cap-equity-six-month-low-TEST 9.0.33-large-cap-equity-six-month-low-TEST-debug 9.0.33-largecap-equity-six-month-low-TEST 9.0.33-largecap-equity-six-month-low-TEST-debug
+9.0.34,Android,CI,1,1,0,1,0,1,1,9034,9.0.34-multify-ui-on-demand-TEST 9.0.34-multify-ui-on-demand-TEST-debug
+9.0.35,Android,CI,1,1,0,1,0,1,1,9035,9.0.35-phayra-ui-6m-on-demand-TEST 9.0.35-phayra-ui-6m-on-demand-TEST-debug
+9.0.36,Android,CI,1,2,0,2,0,2,2,9036,9.0.36-phayra-3m-6m-lows-TEST 9.0.36-phayra-3m-6m-lows-TEST-debug
+9.0.37,Android,CI,1,1,0,1,0,1,1,9037,9.0.37-phayra-prior-low-screen-TEST 9.0.37-phayra-prior-low-screen-TEST-debug
+9.0.38,Android,CI,1,5,0,5,0,5,5,9038,9.0.38-phayra-market-cap-badges-TEST 9.0.38-phayra-market-cap-badges-TEST-debug
+9.0.39,Android,CI,1,4,0,4,0,4,4,9039,9.0.39-api-reliability-TEST 9.0.39-api-reliability-TEST-debug
+9.0.40,Android,CI,1,4,0,4,0,4,4,9040,9.0.40-beta-detail-capacity-TEST 9.0.40-beta-detail-capacity-TEST-debug
+9.0.41,Android,CI,1,11,0,11,0,7,11,9041,9.0.41-fixed-safety-reliability-TEST 9.0.41-fixed-safety-reliability-TEST-debug
+9.0.42,Android,CI,1,5,0,5,0,3,5,9042,9.0.42-large-swing-low-pe-TEST 9.0.42-large-swing-low-pe-TEST-debug
+9.0.43,Android,CI,1,5,0,5,0,3,5,9043,9.0.43-large-watch-learning-TEST 9.0.43-large-watch-learning-TEST-debug
+9.0.44,Android,CI,1,4,0,4,0,2,4,9044,9.0.44-adaptive-lows-support-TEST 9.0.44-adaptive-lows-support-TEST-debug
+9.0.45,Android,CI,1,2,0,2,0,1,2,9045,9.0.45-amfi-candle-validation-TEST 9.0.45-amfi-candle-validation-TEST-debug
+9.0.46,Android,CI,1,2,0,2,0,1,2,9046,9.0.46-institutional-intelligence-TEST 9.0.46-institutional-intelligence-TEST-debug
+9.0.47,Android,CI,1,2,0,2,0,1,2,9047,9.0.47-institutional-history-hourly-TEST 9.0.47-institutional-history-hourly-TEST-debug
+9.0.48,Android,CI,2,6,0,6,0,4,6,9048,9.0.48-disclosure-coverage-low-audit-TEST 9.0.48-disclosure-coverage-low-audit-TEST-debug 9.0.48-institutional-unclassified-cap-diagnostics-TEST 9.0.48-institutional-unclassified-cap-diagnostics-TEST-debug
+9.0.49,Android,CI,1,1,0,1,0,1,1,9049,9.0.49-research-clarity-audit-TEST 9.0.49-research-clarity-audit-TEST-debug
+9.0.50,Android,CI,1,1,0,1,0,1,1,9050,9.0.50-master-session-validation-TEST 9.0.50-master-session-validation-TEST-debug
+9.0.51,Android,CI,2,1,0,1,0,1,1,9051,9.0.51-archive-resilience-TEST 9.0.51-archive-resilience-TEST-debug 9.0.51-nse-archive-recovery-TEST
+9.0.52,Android,CI,1,6,0,6,0,6,6,9052,9.0.52-research-recovery-TEST 9.0.52-research-recovery-TEST-debug
+9.0.53,Android,CI,1,1,0,1,0,1,1,9053,9.0.53-diagnostic-export-recovery 9.0.53-diagnostic-export-recovery-TEST-debug
+9.0.54,Android,CI,1,8,0,8,0,8,8,9054,9.0.54-consolidated-research 9.0.54-consolidated-research-TEST-debug
+9.0.55,Android,CI,1,1,0,1,0,1,1,9055,9.0.55-low-discovery-net-flow 9.0.55-low-discovery-net-flow-TEST-debug
+9.0.56,Android,CI,1,1,0,1,0,1,1,9056,9.0.56-ownership-intelligence 9.0.56-ownership-intelligence-TEST-debug
+9.0.57,Android,CI,2,10,0,10,0,10,10,9057,9.0.57-performance-checkpoints 9.0.57-performance-checkpoints-TEST-debug 9.0.57-performance-evidence 9.0.57-performance-evidence-TEST-debug
+9.0.58,Android,CI,1,1,0,1,0,1,1,9058,9.0.58-news-portfolio-intelligence 9.0.58-news-portfolio-intelligence-TEST-debug
+9.0.59,Android,CI,1,1,0,1,0,1,1,9059,9.0.59-portfolio-shadow 9.0.59-portfolio-shadow-TEST-debug
+9.0.60,Android,CI,1,2,0,2,0,1,2,9060,9.0.60-reliability-recovery 9.0.60-reliability-recovery-TEST-debug
+9.0.61,Android,CI,1,1,0,1,0,1,1,9061,9.0.61-reliability-intelligence 9.0.61-reliability-intelligence-TEST-debug
+9.0.62,Android,CI,1,1,0,1,0,1,1,9062,9.0.62-single-api-performance 9.0.62-single-api-performance-TEST-debug
+9.0.63,Android,CI,1,2,0,2,0,2,2,9063,9.0.63-material-ui 9.0.63-material-ui-TEST-debug
+9.0.64,Android,CI,1,2,0,2,0,2,2,9064,9.0.64-evidence-integrity 9.0.64-evidence-integrity-TEST-debug
+9.0.65,Android,CI,1,1,0,1,0,1,1,9065,9.0.65-compact-prices 9.0.65-compact-prices-TEST-debug
+9.0.66,Android,CI,1,2,0,2,0,2,2,9066,9.0.66-entry-references 9.0.66-entry-references-TEST-debug
+9.0.67,Android,CI,1,1,0,1,0,1,1,9067,9.0.67-evidence-continuity 9.0.67-evidence-continuity-TEST-debug
+9.0.68,Android,CI,1,1,0,1,0,1,1,9068,9.0.68-swing-market-context 9.0.68-swing-market-context-TEST-debug
+9.0.69,Android,CI,2,1,0,1,0,1,1,9069,9.0.69-section-outcomes 9.0.69-section-outcomes-TEST-debug 9.0.69-unified-outcome-intelligence
+9.0.70,Android,CI,1,2,0,2,0,1,2,9070,9.0.70-p3-research-preview 9.0.70-p3-research-preview-TEST-debug
+9.0.71,Android,CI,1,6,0,6,0,6,6,9071,9.0.71-daily-top-five 9.0.71-daily-top-five-TEST-debug
+9.0.78,Android,CI,1,1,0,1,0,1,1,9078,9.0.78-intelligence-preview 9.0.78-intelligence-preview-TEST-debug
+9.0.79,Android,CI,1,2,0,2,0,2,2,9079,9.0.79-performance-research 9.0.79-performance-research-TEST-debug
+9.0.80,Android,source evidence only,1,0,0,0,0,0,0,,9.0.80-candle-research
+9.0.81,Android,CI,1,1,0,1,0,1,1,9081,9.0.81-candle-news-research 9.0.81-candle-news-research-TEST-debug
+9.0.82,Android,CI,1,4,0,4,0,4,4,9082,9.0.82-swing-entry-alert-research 9.0.82-swing-entry-alert-research-TEST-debug
+9.0.83,Android,CI,1,2,0,2,0,2,2,9083,9.0.83-evidence-reliability 9.0.83-evidence-reliability-TEST-debug
+9.0.84,Android,CI,2,2,0,2,0,2,2,9084,9.0.84-range-alert-research 9.0.84-range-alert-research-TEST-debug 9.0.84-reliability-performance 9.0.84-reliability-performance-TEST-debug
+9.0.85,Android,CI,1,1,0,1,0,1,1,9085,9.0.85-candle-independent-intelligence 9.0.85-candle-independent-intelligence-TEST-debug
+9.0.86,Android,CI,1,1,0,1,0,1,1,9086,9.0.86-candle-history-benchmarks 9.0.86-candle-history-benchmarks-TEST-debug
+9.0.87,Android,CI,1,1,0,1,0,1,1,9087,9.0.87-manual-trade-portfolio 9.0.87-manual-trade-portfolio-TEST-debug
+10.0.0,Android,CI,1,1,0,1,0,1,1,10000,10.0.0-clarity 10.0.0-clarity-TEST-debug
+10.0.1,Android,CI,1,1,0,1,0,1,1,10001,10.0.1-research-continuity 10.0.1-research-continuity-TEST-debug
+10.0.2,Android,CI,1,2,0,2,0,2,2,10002,10.0.2-morning-auth 10.0.2-morning-auth-TEST-debug
+10.0.3,Android,CI,2,8,0,8,0,6,8,10003,10.0.3-portfolio-clarity 10.0.3-portfolio-clarity-TEST-debug 10.0.3-portfolio-research 10.0.3-portfolio-research-TEST-debug
+10.0.4,Android,CI,1,1,0,1,0,1,1,10004,10.0.4-fixed-immediate-display 10.0.4-fixed-immediate-display-TEST-debug
+10.0.5,Android,CI,1,1,0,1,0,1,1,10005,10.0.5-fixed-timing-shadow 10.0.5-fixed-timing-shadow-TEST-debug
+10.0.6,Android,CI,1,1,0,1,0,1,1,10006,10.0.6-alpha-only-research 10.0.6-alpha-only-research-TEST-debug
+10.0.7,Android,CI,1,1,0,1,0,1,1,10007,10.0.7-one-side-candle 10.0.7-one-side-candle-TEST-debug
+10.0.8,Android,CI,1,11,0,11,0,11,11,10008,10.0.8-idle-polling 10.0.8-idle-polling-TEST-debug
+10.0.9,Android,CI,1,1,0,1,0,1,1,10009,10.0.9-consolidated 10.0.9-consolidated-TEST-debug
+10.1.0,Android,CI,1,6,0,6,0,6,6,10100,10.1.0-autonomous-research 10.1.0-autonomous-research-TEST-debug

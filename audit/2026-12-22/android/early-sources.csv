@@ -1,0 +1,11 @@
+version,code,application_id,parts,format,members,bytes,archive_sha256,duplicate_git_directory
+4.0.0-vivo-y73-final,400,com.multify.traderpro.vivoy73final,4,tar.gz,102,74465,d192d593a3d3f50a43be69d151309c7443565ce334e81e5298c3266b29ad0ff9,
+4.0.0-vivo-y73-final,400,com.multify.traderpro.vivoy73final,4,tar.gz,105,75852,081b7c342a9cbb9a7955879b4ac675e92e5f1161944ada623ea04f53df1d81cf,
+4.0.0-final-vivo-y73,400,com.multify.traderpro.finalv4,2,tar.gz,105,71371,4af5225aacf8c95d5d01966d8b3d8a961ebd4b0daa76dcbe7ce705f5ad025e72,
+4.4.0-priority-fasttrack,440,com.multify.traderpro.vivoy73final,8,zip,114,137866,360adc7d4eed9165808c5ceb7e3c281b96663283ba9f6d5b22ea1a9b9ced855d,
+4.5.0-live-gateway,450,com.multify.traderpro.vivoy73final,7,zip,161,182281,773a14b486d69a85753a627938f6488a6eea0be77f6ee1097f50b44ddac79170,.bootstrap
+4.1.0-final-learning30,410,com.multify.traderpro.vivoy73final,9,tar.gz,105,78403,1b875f28294ddc0b64c8342be929029debce7c759e5d4b4fadb97a358f51e0df,
+4.3.0-wave10-adaptive,430,com.multify.traderpro.vivoy73final,3,tar.gz,109,92160,40d73882b45309bac3c01c4f40b182c4a546f6f37b5fa38283d6001543b1c8bc,
+4.3.0-wave10-adaptive,430,com.multify.traderpro.vivoy73final,3,tar.gz,109,92162,04b55f755791c142754add50c45f227bda9c08b97e77c6c185e604b17f0b5e92,
+4.6.0-wave1-average-trailing-shadow,460,com.multify.traderpro.vivoy73final,1,zip,120,130017,202c527202bc50668e4cb7af5a2cbd6b321f170f0f21df3018e4aff5e57a2b3a,.shadow_bootstrap
+4.7.0-wave1-average-trailing-fresh,470,com.multify.traderpro.v470,1,zip,120,129787,9cc5465293ac86cd458bf93d5142f7b2840ec18e544b63d8471447dbfee24826,.fresh_v470

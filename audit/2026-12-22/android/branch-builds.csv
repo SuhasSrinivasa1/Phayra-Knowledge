@@ -1,0 +1,263 @@
+branch,sha,evidence,signed_at_tip,signed_named_branch,manifest_versions_at_tip,manifest_versions_by_branch,exact_artifact_ids
+build-metadata,46ba621ca30cac5cb90ace41eac06d61fb3edc88,no signed match,0,0,,,
+build-v781-apk,e39cec261590f03075ec65f2677021cb930a2689,signed at tip,1,1,7.8.1,7.8.1,12552299194
+build-v782-apk,80e904b46ef1d84b6c47d028e000fac384481ca0,signed at tip,1,1,7.8.2,7.8.2,12626624465
+build-v783-apk,d30292c4f1e4afb3a19ffffc17cbcc4f4152cafe,signed at tip,1,3,7.8.3,7.8.3,12631685971
+build-v784-apk,0940c9aaadb93dbc2a71cbd1c68915a8f8601b67,signed at tip,1,1,7.8.4,7.8.4,12632680556
+build-v785-apk,f2ff210a53a7c32b9c09a4fafe4d5d89dcdf0497,signed at tip,1,1,7.8.5,7.8.5,12634395677
+build-v786-apk,57f694199754b283dadcc0f1f0b8fc6b2ed4e49b,signed at tip,1,1,7.8.6,7.8.6,12636684450
+build-v788-forecast-early,2898fdff5a647bd07d7c50c0de6367de4f9a62a4,signed at tip,1,1,7.8.8,7.8.8,12648137064
+build-v789-forecast-growing-reference,e8bf94251e60a4506156329eb2c709b3869d53bb,signed at tip,1,1,7.8.9,7.8.9,12654496404
+build-v790-dual-fixed-apk,e202e976e126ea849f4d53494c36a01282f39aa8,no signed match,0,0,,,
+build-v790-entry-intelligence,7ae498d0f39d12d169cd70fe71e08941ac7dd0b0,signed at tip,1,1,7.9.0,7.9.0,12658310224
+build-v791-app-owned-sell,bb6a9ae6d22ee5b39ac8e1fb36ce4d0345344e38,signed at tip,1,1,7.9.1,7.9.1,12683925687
+build-v792-forecast-speed,05ace15a804478fcbbffef3d5265f50aa523bb97,signed at tip,1,1,7.9.2,7.9.2,12715531569
+build-v793-compile-only,e47b42ebe427fd245331c413c2e681a42277b107,signed at tip,1,1,7.9.3,7.9.3,12720423003
+build-v793-dex-verifier-fix,9955fc4212a9c710bc6c8c83af98a9b0cc77a090,signed at tip,1,1,7.9.3,7.9.3,12720208391
+build-v794-apk-package,5abc8e01d0ef0d62cb1261f7b026103619342a69,signed at tip,1,1,7.9.4,7.9.4,12730383971
+build-v794-five-minute-performance,90e6f5f1133a61343da48c0dffee6c1dfa7898b7,signed at tip,1,1,7.9.4,7.9.4,12731860205
+build-v795-forecast-one-minute,0c069eab986a06d489d73082cc25796b196e0f61,signed at tip,1,1,7.9.5,7.9.5,12743479570
+build-v795-package,180d5cb8a6e93e21100972eb2a0e28f504091826,signed at tip,1,1,7.9.5,7.9.5,12743563021
+build-v796-fixed-speed-research,b714747b0b01aabe841bc35538935d12434bc6d0,signed at tip,1,1,7.9.6,7.9.6,12752361836
+build-v796-package,4e07a15184197d4c183f910306ce46e89252d0c7,signed at tip,1,1,7.9.6,7.9.6,12751262844
+build-v797-fixed-arm-forecast-reliability,b8f743e1bc35a8a2dc6345ca41c3af5447add5ae,signed at tip,1,1,7.9.7,7.9.7,12821046477
+build-v797-fixed-iso-forecast-arm,b8a79b95a62d250d11765a7f371309cecb8a0efa,signed at tip,1,1,7.9.7,7.9.7,12798845061
+build-v797-package,ea2453a93e6c45ce30c65af4b7e6dc7ee9c05a51,no signed match,0,0,,,
+build-v797-package-20261028b,b8f743e1bc35a8a2dc6345ca41c3af5447add5ae,signed at tip,1,0,7.9.7,,12821046477
+build-v797-package-verified,6f4fdd0776ada50169002aa8c4c9d4d50bee93ed,signed at tip,1,1,7.9.7,7.9.7,12797948522
+build-v797-standalone-verified,61879ee78ba3ce75df686aff6b0518fdc0956620,signed at tip,1,1,7.9.7,7.9.7,12820161833
+build-v798-broker-safety-fixed-priority,5ff44d84fb089f9c3f503d6d64bfcac7496b131e,signed at tip,1,1,7.9.8,7.9.8,12821685711
+build-v799-preserved-learning-fixed-reliability,9221a85b3fa593e213c1e033678ff0a275cce95c,signed at tip,1,3,7.9.9,7.9.9,12825162151
+codex-v769-hot-data-forecast-uplift-20261023,943f7f7da6b6659378352af00a44ae9b9c6b05fc,signed at tip,5,0,7.6.9,,12498009641 12498144447 12498414486 12498972788
+codex-v770-market-priority-reliability-20261023,cda93a5a4ed1b4e38e756ed3699be07aba6b40e8,signed at tip,5,0,7.7.0,,12501781029 12501816362 12501836209 12502065124
+codex-v771-deep-telemetry-20261023,96f02c3fa8f45719efddf27a06fa6a9fb9340715,signed at tip,5,0,7.7.1,,12504088469 12504776885 12505081488 12505505474
+codex-v772-universal-positive-replay-20261023,8a41c782f4fc42423c0d8099a801a54836128d92,signed at tip,3,0,7.7.2,,12506999152 12507801677 12507806558
+codex-v773-fixed-delivery-latency-20261023,67ec1c70af311f330a93a0507b6fe754a075e2f6,no signed match,0,0,,,
+codex-v773-fixed-order-first-notify-20261023,1b38a2be4c4c3c2212cbfcd3afb0f1250f246ff1,signed at tip,5,0,7.7.3,,12520271061 12520386320 12520646071 12520895190
+debug-v792-launch-crash,f2a05992d1ade78cff7246d6c87b8980d2e1c2e7,no signed match,0,0,,,
+fix-v7934-fixed-min-price-150,c6fd4641814ace2f961cf5561fde0fff9e857d54,no signed match,0,0,,,
+fix-v7941-remove-fixed-5m-shadow,c4a3cf13aa193e912b2fe8e774c5aa42b994e4aa,signed at tip,1,1,7.9.41,7.9.41,13213303556
+fixed-lite-v1-material3-replay-verification,d3f0c91907d1e317e205cdfaaa0c7c1f1c082cad,no signed match,0,0,,,
+fixed-pro-lite-independent-app-v1,00104c5656db12d7a804eb02e5c1bbec22919b1c,no signed match,0,0,,,
+learning-20261215-morning-diagnostics,3724145ad947d4e67c4792a952e07470933540e2,no signed match,0,0,,,
+main,c07a99b6cb85e3adc4e35e88bb558e38e83130e5,signed on branch only,0,577,,4.5.0 4.6.0 4.6.1 4.7.0 4.8.0 4.8.1 4.8.2 4.8.3 4.8.4 4.8.5 4.9.0 5.0.0 6.0.0 6.1.0 6.2.0 6.3.0 6.4.0 6.5.0 6.6.0 6.7.0 6.8.0 6.9.0 7.0.0 7.1.0 7.2.0 7.3.0 7.3.1 7.3.2 7.3.3 7.4.0 7.4.1 7.5.0 7.5.1 7.5.2 7.5.3 7.5.4 7.5.5 7.5.6 7.5.7 7.5.8 7.5.9 7.6.0 7.6.1 7.6.2 7.6.3 7.6.4 7.6.5 7.6.6 7.6.7 7.6.8 7.6.9 7.7.0 7.7.1 7.7.2 7.7.3,
+major-v8-fixed-early-intelligence,3cdb6fcd3ce1f413900830a8a71903f6624d071b,signed at tip,1,13,8.0.0,8.0.0,13233371251
+manual-mis-target-060-20261215,67dd7cc00d46f349e5734aa9951ae3e917aa29e4,no signed match,0,0,,,
+multify-quickbuy-only-20261103,ba5fe3d38b0b69e752745bb72ddfc2439e0cf90f,signed at tip,2,1,1.0.0,1.0.0,13209454979
+phayra-autonomous-mac,a53340ce684363210a17146ab209bb19dd1375f4,no signed match,0,0,,,
+phayra-mac-v10.1.13,2cfc66a47635accfa3955649a04790776724f183,website archive,0,0,,,
+strategy-baseline-v9.0.71-20261211,0ac46360b4522b120c1808f4873c8d2377992e0e,signed at tip,1,0,9.0.71,,16536155359
+v4.6-wave1-shadow-apk,9df55739aebf26acb10d79008ef4eea4b232483b,signed at tip,1,1,4.6.0,4.6.0,11528055093
+v4.7-fresh-app,c7c3fddff0560b5ab6a388b31137a268eb7199c4,signed at tip,1,1,4.7.0,4.7.0,11529511410
+v7.1-trail-gtt-recovery,98109fceed4022f072081636e9532cf93f64a27e,signed at tip,1,0,7.1.0,,12130543121
+v7.1-trailing-gtt-recovery,98109fceed4022f072081636e9532cf93f64a27e,signed at tip,1,0,7.1.0,,12130543121
+v9-master-validation-shadow-20261113,b81c6f666fcde8c1eab8cb02624674264e781526,signed at tip,1,4,9.0.0,9.0.0,14045698858
+v630-realized-adaptive-trail,8be69d74eeeb473b700bebcb2d24d7520178c88b,no signed match,0,0,,,
+v640-execution-telemetry-ui,6e593311d3c8c96a42ad8f7834a98c9c83142ba0,signed at tip,1,0,6.4.0,,11676321237
+v650-trailing-reconciliation,9a68ab5b9ef23c804c9d88661215b2314433a658,signed at tip,1,0,6.5.0,,11785677646
+v660-live-hardening,0db39aae45497eb3a15f3dde91f468b3859af171,no signed match,0,0,,,
+v670-profit-gated-trailing,6911cc8b0343be30d89e4fdf5090a5e1a0b84a43,signed at tip,2,0,6.7.0,,11871696589
+v680-final-adaptive-forecast,8bcc6b9f1f4f0417b8c70973708f6b1b3e881316,signed at tip,2,0,6.8.0,,11945245942
+v690-production-learning,38f831de12a38c0b44af3eedb4435f33d82103ac,no signed match,0,0,,,
+v700-major-long-engine,aaf4b571adede90d371ff1d9036d5ecd10f04780,signed at tip,2,0,7.0.0,,12129760898
+v700-major-production,b79bda8075ccb783c9d650cfe42be6204182a027,signed on branch only,0,10,,7.0.0,
+v730-resilient-forecast,929a754a356cb07ac98618ad480762416df4f4e8,no signed match,0,0,,,
+v731-learning-restore,ab4d18efb5479ce10c36658c92cdc9a297d486de,signed at tip,2,0,7.3.1,,12206606511 12207510164
+v800-dual-account-fixed-fast-test,3cdb6fcd3ce1f413900830a8a71903f6624d071b,signed at tip,1,0,8.0.0,,13233371251
+v801-diagnostics-forecast-univest-recovery,653a26b7df3ed37fccc0836c5ca15a7a221ba4d0,signed at tip,1,1,8.0.1,8.0.1,13301695612
+v802-reliability-early-intelligence-test,231c9eb2f3d5dcfcf7bfda90a4aa8bdfa86d6eaf,signed at tip,1,6,8.0.2,8.0.2,13306913113
+v803-fixed-execution-evidence-test,756eda158e52aa9ed0461514348be45f2cfea91f,signed at tip,1,2,8.0.3,8.0.3,13315272095
+v804-fixed-speed-and-candidate-monitor-test,82cbf654f4c5258bfe4919cca3766cd9bfd4cfd3,signed at tip,1,5,8.0.4,8.0.4,13316987631
+v805-fixed-entry-quality-peak-guard-test,c359ca3ca248918e13b7408c3e081101726a3980,signed at tip,1,7,8.0.5,8.0.5,13331466619
+v806-fixed-repeat-qualification-test,f90f6aa0eaa2f08b05a525e5d01117817374ca71,signed at tip,1,6,8.0.6,8.0.6,13335866355
+v807-gtt-reconciliation-ui-test,f238c16e3f602596045bb655be10cb8808c2bb46,signed at tip,1,2,8.0.7,8.0.7,13389936940
+v810-early-conviction-dual-lane-test,49a2d17d95cb446dc28bec65cc76b9ca604464b3,signed at tip,1,3,8.1.0,8.1.0,13395291018
+v820-fixed-fast-only-test,e3f32a92f1cd9179b6f75e3a79d8830979a2440b,signed at tip,1,1,8.2.0,8.2.0,13397229972
+v830-fixed-dual-data-beta-alpha-test,7fdef550928fc8d2c8965b759025c55d6b95f9b6,signed at tip,1,1,8.3.0,8.3.0,13403274231
+v831-muhurat-fixed-reliability-test,ed3e73dd07b2959ec49f0f2f7352a0b703cf0c29,signed at tip,1,3,8.3.1,8.3.1,13407962110
+v832-preopen-session-20261108-test,f43d4e9ef22447116bccd9269bbfc124a8c48d4e,signed at tip,1,4,8.3.2,8.3.2,13408934022
+v833-fixed-90s-scan-only-test,0511af4eb820683bd39bfbd9abfb39053220079f,signed at tip,1,1,8.3.3,8.3.3,13409809480
+v834-full-evidence-observability-test,e506db984f225a56852cf28a963ba4d463b62308,signed at tip,1,2,8.3.4,8.3.4,13495096680
+v835-circuit-aware-buy-test,60bc87590d6b150a469ceb0b5826b07fe3c25e74,signed at tip,2,7,8.3.5,8.3.5,13561686928 13561927293
+v835-five-percent-hard-stop-test,4f8b26110e1fe7156b53e22475d10525036038d2,signed at tip,1,3,8.3.5,8.3.5,13485179269
+v835-hard-stop-minus-5pct-test,839fbdc19e20013c051398a89adde1d76490f555,signed at tip,1,2,8.3.6,8.3.5 8.3.6,13487434240
+v836-gtt-wallet-test,bc6783d3fe4a1faf7c92a4ddc5cae6a1729a066d,signed at tip,2,2,8.3.6,8.3.6,13649398745 13649568067
+v837-fixed-baseline-gtt-recovery-evidence-test,c7c318cd796b68ffc43113a7f689314b613d9384,signed at tip,1,1,8.3.7,8.3.7,13491618919
+v837-fixed-scan-diagnostics,06c2e296d09d47c7d01f0cd3f9ac632e65f6fa08,signed at tip,2,2,8.3.7,8.3.7,13652161704 13652395833
+v838-execution-cooldown-performance,87a2a586049df1f1653153f2ee964a91c8e85623,signed at tip,2,2,8.3.8,8.3.8,13654590926 13654890321
+v839-budget-only-api-cooldown-audit,44c592dd0601f94686ea18cd3098c20ed849f026,signed at tip,2,4,8.3.9,8.3.9,13657897550 13658111807
+v839-fixed-api-efficiency-wallet-free,fd4cc9ecd2b32006df55fc4b536e4ab6dc550e09,signed at tip,2,4,8.3.9,8.3.9,13656523706 13657241440
+v901-candle-data-and-beta-cooldown-20261116,e4233f3ae7659c1f8a9f81193be8574c696a648f,signed at tip,2,3,9.0.1,9.0.1,14197129931 14197577611
+v902-fixed-speed-parity-prefetch-20261116,e2a5dd1e6d1d3f62ff1323e29043fd729ee70a26,signed at tip,2,2,9.0.2,9.0.2,14200646734 14200815880
+v903-fixed-60pct-account-quotas-20261116,4d346c127b6c647a4286baaf09ecd71a250b29e1,signed at tip,2,4,9.0.3,9.0.3,14202328818 14202373586
+v904-fixed-dual-account-recovery-20261116,adc0eb12f0dc384f02b225739ee5fed5813feea6,signed at tip,2,5,9.0.4,9.0.4,14204684943 14205237739
+v905-independent-quote-history-routing-20261116,d3289ff4278aefdb92971fbd49c8a269f4b707d9,signed at tip,2,2,9.0.5,9.0.5,14208979239 14209039055
+v906-api-recovery-research-integrity-20261116,658ffc4c75253341b0996a3b18951886b68222c3,signed at tip,2,9,9.0.6,9.0.6,14221099939 14221785695
+v907-fixed-auto-buy-throttle-safe-recovery-20261117,67cb146b057f17cc2366941e4b1597b664d8e195,signed at tip,2,15,9.0.7,9.0.7,14301448555 14302420000
+v908-beta-first-fixed-execution-freshness-20261117,278a8cd5e7e39619e82838192a9c2bea9aa3676c,signed at tip,2,2,9.0.8,9.0.8,14307408734 14307449248
+v908-fixed-scan-timing-guardrail-shadow-20261117,6a184d307b7a1c60409918b694939aa1b02d14a5,signed at tip,2,2,9.0.8,9.0.8,14301649414 14302951604
+v909-dual-window-api-governor-20261117,5b31ec3f805b8db683bfd6202edfa229bda45a06,signed at tip,2,2,9.0.9,9.0.9,14312421151 14312645533
+v1010-phayra-autonomous-20261216,204496cd253eae52bc795e1cc4700cdf2112b173,signed at tip,1,6,10.1.0,10.1.0,17038136350
+v7910-readiness-verified,d6156d9c4ca9045b8cf3b936999d518b83d55742,signed at tip,1,1,7.9.10,7.9.10,12827569655
+v7911-common-stop-one-percent,0712442f7786b3291b2b808ab44654bf1cb6af71,signed at tip,1,1,7.9.11,7.9.11,12831685171
+v7911-common-two-percent-stop,b40d77e01fcac22fdc0e3c0580ee2ecc34053499,signed at tip,1,1,7.9.11,7.9.11,12830213171
+v7912-fixed-nonblocking-evidence,539a68bb792857e5ea5b1c310ecd7df48e9acc7f,signed at tip,1,1,7.9.12,7.9.12,12834545039
+v7913-forecast-completion-cache-fix,9f97b803b20eef9538463b4208bcb06a6e1f4d10,signed at tip,1,1,7.9.13,7.9.13,12875450781
+v7914-learning-restore-io-batch,bfe62a26fa31bae6e3a6a039900f78320c0e50ba,signed at tip,1,1,7.9.14,7.9.14,12877934723
+v7915-fixed-first-api-scheduler,e084e076c5cd8c29c2ab233c9f2fe86676d2c05a,signed at tip,1,1,7.9.15,7.9.15,12887406958
+v7916-alpha-beta-forecast-research,f83cb8d49d538c97dd0465552c7d880fd8df7abb,signed at tip,1,1,7.9.16,7.9.16,12904762594
+v7917-fixed-first-async-market-hub,07278226b851262d3b10762de73dbcf1443d8887,signed on branch only,0,2,,7.9.17,
+v7918-fixed-entry-quality-forecast-recovery,6a0ea5ed927bb5f2f6ff152219af9d3a401704c5,no signed match,0,0,,,
+v7918-fixed-entry-quality-forecast-recovery-clean,b08714efc8bcf9548567a07ed3504f2db89f1db3,signed at tip,1,8,7.9.18,7.9.18,12956304010
+v7918-fixed-entry-quality-forecast-recovery-release,877068dbc860384c6bd12414759f466cc831faa9,signed at tip,1,0,7.9.17,,12925757935
+v7919-beta-research-multipeak-fixed-protected,8377e2b1fc419587c7c23dc4f53f34a7162099a6,signed at tip,1,2,7.9.19,7.9.19,12958575947
+v7920-gtt-fill-reconciliation-net-trail-fixed-forecast-diagnostics,fef58be281d0d7f09fc7085417ba922fb33f3c09,signed at tip,1,1,7.9.20,7.9.20,12960388715
+v7920-net-profit-sell-reconciliation-pre-spike-quality,b7f6ed8ad4e5353816daf4bfbd622e79df298b0c,no signed match,0,0,,,
+v7920-net-profit-sell-reconciliation-pre-spike-quality-fixed,14cfdab590aea346dc740e7ab92e50ea9eae306b,signed on branch only,0,4,,7.9.20,
+v7921-prespike-forecast-calibration-gtt-safe-monitor,8ed4d90f2c4169a3da358d9d57521b21ee17dfb5,signed at tip,1,2,7.9.21,7.9.21,12961394347
+v7922-fixed-guardrails-forecast-calibration-gtt-safe,68b6206c2dd4683aa27999c0c3d640a06e915ab5,signed at tip,1,1,7.9.22,7.9.22,12961449540
+v7923-visible-research-fixed-holds-forecast-publication,e7db4ca490a39b37be8365674942fd1fb506c12c,signed at tip,1,1,7.9.23,7.9.23,12963878448
+v7924-fixed-section-forecast-fairness-provisional-watch,811c2384f8dc1cf0c0348258315d5c7e738f6bc7,signed at tip,1,1,7.9.24,7.9.24,12965074366
+v7925-alpha-ltp-cooldown-research-visibility-backfill,d558390d34b6964c07a25a89a69f596e080e02df,signed at tip,1,1,7.9.25,7.9.25,12968347375
+v7926-forecast-close-session-calibration-replay,4befefae78767fe8af8990aea169e2840b8e82eb,signed at tip,1,1,7.9.26,7.9.26,12978034133
+v7927-fixed-restore-speed-forecast-visible,87b87a77eab68771ce5f39541005d477a556cdc5,signed at tip,1,1,7.9.27,7.9.27,13075282089
+v7928-forecast-news-persistent-learning,8e3505ef77cdb6f860385426f46c07c7b1e1e5d1,signed at tip,1,1,7.9.28,7.9.28,13076073593
+v7929-multify-positive-beta-capture,76517467fb7fd4f7cac33a4b7931958375e05c4e,signed at tip,1,1,7.9.29,7.9.29,13076932389
+v7930-forecast-replay-candle-parser,dda984f59dce42c161b1bbb319eb7e2d414ab883,signed at tip,1,1,7.9.30,7.9.30,13078128227
+v7931-fixed-v791-parity-default-off,fc0f7f30e6725f018354bf6d97a950980c15e7bf,signed at tip,1,1,7.9.31,7.9.31,13080302035
+v7932-nse-news-early-catalyst-learning,0f8b3b3e35ac08aa4c5f985dcf5c211db5832af4,signed at tip,1,2,7.9.32,7.9.32,13092005666
+v7933-univest-sameday-48-learning,d4b262ea415ceb52ac582bf452c5c2ad5f794314,signed at tip,1,1,7.9.33,7.9.33,13093462586
+v7934-news-evidence-reliability,9b467cc5df5f77128aafd4de55ca5d3e8fee5aa7,signed at tip,1,1,7.9.34,7.9.34,13094313314
+v7935-price-band-fixed-shadow-experiment,05e925a8518e6bdae1a974e86eeb4dad1d7c9619,signed at tip,1,1,7.9.35,7.9.35,13123873466
+v7936-alpha-sparecapacity-5m-depth,70682e205b992940168947dc3e44a119b493cae2,signed at tip,1,1,7.9.36,7.9.36,13125320688
+v7937-safety-price-news-alpha-headroom,7581c758fd9f6d4114c2782396d9c368a9f46215,signed at tip,1,2,7.9.37,7.9.37,13126027549
+v7938-forecast-news-fixed-shadow-audit,ca3aa34b0562bce7553c2d53ef7ed09bc95e1347,signed at tip,1,4,7.9.38,7.9.38,13206014735
+v7940-protected-parallel-buys-trail,8cac8ce4ce2f44622ca0acd69c45d761f6c3bed0,signed at tip,1,1,7.9.40,7.9.40,13208482692
+v7942-univest-multify-sameday-learning,f5897ae3a90a94222fcc31d2ff61c2b3d4e55fca,signed at tip,1,3,7.9.42,7.9.42,13215394730
+v7943-persistent-decision-evidence,2fd20862fc27c9f313ad78c9a7ca6431fdb5d01b,signed at tip,1,3,7.9.43,7.9.43,13218526398
+v7944-fixed-api-protection-latency,5e0b29fceadd510850f6e021a5ab347cc766de64,signed at tip,1,2,7.9.44,7.9.44,13224683200
+v8310-fixed-auto-buy-new-signals-only,9a8a8343514d7538410bbb77173f8841511b8fff,signed at tip,1,1,8.3.10,8.3.10,13660008814
+v8311-fixed-buy-independent-recovery,b652a57a183346c6929389d4bccc473ca503c385,signed at tip,1,7,8.3.11,8.3.11,13660604246
+v8312-final-fixed-late-entry-guard,2725df3aca18cccb81b8a303222526823675e997,signed at tip,1,4,8.3.12,8.3.12,13662439192
+v8313-production-fixed-performance,2b023213919e9f229a7dd171ba1d8d9ac8cf4d15,signed at tip,1,7,8.3.13,8.3.13,13671555422
+v8313-unified-fixed-api-and-buy-readiness,058e410356196803647f1866687653b6ec71935c,signed at tip,1,2,8.3.13,8.3.13,13671365393
+v8314-independent-accounts-fixed-compat-production-candidate,091510a9b9a1375c0b3a0436c284bb70b24e16db,signed at tip,1,2,8.3.14,8.3.14,13675065709
+v8315-adaptive-dual-account-quotas,8a35373f59c4b90825fd35d1d098bf07e48d93d3,signed at tip,1,1,8.3.15,8.3.15,13676873807
+v8316-account-api-telemetry-fixed-benchmark,1e167cf64b4931c0c4eb9cdfd5756c1bc252c450,signed at tip,1,2,8.3.16,8.3.16,13679701403
+v8317-accuracy-api-cooldown-logs,36f94b41be6ac885b2d26ecbda9a08244b937afb,signed at tip,1,6,8.3.17,8.3.17,13842508334
+v8317-accuracy-api-stability-shadow,cbc6bc3de71efb64243d101f60150c99130a7936,signed at tip,1,1,8.3.17,8.3.17,13868618907
+v8318-export-research-stability,d387c3396dfc5fb0a0cb4efeac66d943b0365ba7,signed at tip,1,2,8.3.18,8.3.18,13875876208
+v8319-alpha-quote-account-pacing,30d3ab4f474fc1ed4103da5e1247b0078f484eaf,signed at tip,1,1,8.3.19,8.3.19,13922313753
+v8319-api-throttle-reliability,af87c4126572c6aca9a8fadea940011a13bf0ab8,signed at tip,1,1,8.3.19,8.3.19,13922740514
+v8320-rolling-research-and-history-reliability,a69b5b6570a5640b0e7224927916c6d0fd7c265e,signed at tip,1,1,8.3.20,8.3.20,13928422055
+v8321-primary-carry-entry-timing-api-stability,f72a7f73b2b8119e2a0188622df0e882ca26e514,signed at tip,1,1,8.3.21,8.3.21,13933236846
+v8322-pattern-research-timing-diagnostics,2cf595d8d5fbfbda3eda2bd90750da9799f8fc37,signed at tip,1,2,8.3.22,8.3.22,13943010830
+v8323-fixed-preserving-pipeline-reliability,a6752e82a8573db4a050334bf8956fde0c7348e0,signed at tip,1,1,8.3.23,8.3.23,13948126918
+v8324-adaptive-timeframe-evidence-shadow,04ba735befec32e7d62c8269cd3416dd4b5b833f,signed at tip,1,3,8.3.24,8.3.24,13967161390
+v8325-fixed-v8319-selection-parity-speed-guard,30d931ffecb4471641707c95977cb4b1b9c7420b,signed at tip,1,1,8.3.25,8.3.25,14008272484
+v8326-scan-latency-5m-postmarket-shadow,7df5265e5d2fd564b7824a1beaed48b04a3dc54f,signed at tip,1,1,8.3.26,8.3.26,14012492102
+v8327-fixed-single-worker-scan-attribution,9d746e162453f9eacb0df4c5868011088e83e63a,signed at tip,1,1,8.3.27,8.3.27,14018374572
+v8328-hard-stop-minus-2,309b50c297964bf313b26c651a1287e1795e5807,signed at tip,1,1,8.3.28,8.3.28,14020840411
+v9010-univest-alpha-fixed-toggle-20261117,46a35949d6445c0977ded5821215968db0e269b3,signed at tip,2,2,9.0.10,9.0.10,14312573954 14313446895
+v9011-execution-protection-entry-audit-20261117,9f458b837c5f3bb0ff9d6273ea957e9b2621a4ac,signed at tip,2,12,9.0.11,9.0.11,14327977778 14328332534
+v9011-protection-minus3-fix-20261118,8da11db678ed88302fb6b78b06198b7c91eadc53,signed at tip,2,2,9.0.12,9.0.12,14402941230 14403100439
+v9012-monitor-reconcile-hardstop-3pct-20261118,8721e017d7acec1f18321cadcd3e428c39ea5f78,no signed match,0,0,,,
+v9013-recommendation-consumption-fix-20261118,126826cb73b498fd15a70275565362f4a7814652,signed at tip,2,6,9.0.13,9.0.13,14403868636 14404551415
+v9014-protection-discovery-pacing-20261118,00a376d4704bcc186f11d820a025a7e6818de3e4,signed at tip,2,2,9.0.14,9.0.14,14405559642 14406641752
+v9015-nse-master-recovery-20261118,501f04898a942868caed5795e13849b236455d82,signed at tip,2,4,9.0.15,9.0.15,14407994050 14408601175
+v9016-beta-recovery-prefetch-20261118,c67e291b71a86f104c265618eb179eeadafeffbc,signed at tip,2,6,9.0.16,9.0.16,14412194286 14413540774
+v9016-beta-sweep-recovery-20261118,619618283f63a57234f3c555e9bb763095f085d0,signed at tip,2,6,9.0.16,9.0.16,14413156099 14413281011
+v9017-working-range-evidence-20261118,ab3d2293ad3f4b0744ffcb721c9d3df69c255797,signed at tip,2,2,9.0.17,9.0.17,14442952265 14443492298
+v9018-operator-20261119,b67ba293ab107f362c99db29e2a015298694fcab,signed at tip,2,8,9.0.18,9.0.18,14503591654 14504051462
+v9018-operator-clarity-20261119,08beb06581844df3fa2c7cf18fa5542bb50bce49,signed at tip,2,6,9.0.18,9.0.18,14502857751 14503033262
+v9019-recommendation-evidence-20261119,473082dee7cb63feee045b0f647307f4e89667dd,signed at tip,2,5,9.0.19,9.0.19,14513048018 14513476548
+v9020-working-range-toggle-20261119,9fb76dd4c14f49d2f7a6e2b425e8293ff98a2a9f,signed at tip,2,8,9.0.20,9.0.20,14523343140 14524545918
+v9021-working-range-auto-buy-20261120,611590a6d667d4809d6fa5e27c32e43230f5335a,signed at tip,2,40,9.0.21,9.0.21,14604198155 14604706360
+v9021-working-range-autobuy-reviewed-20261120,36abf44ddf6fb635340d35a1d6d2e3e46a5ab463,signed at tip,3,7,9.0.21,9.0.21,14603404870 14603944899 14603953978
+v9022-working-range-target-stop-momentum-20261120,9372fb95c1b93fecedd6ab60f25684b33b413886,signed at tip,2,2,9.0.22,9.0.22,14608688239 14608708171
+v9023-working-range-entry-band-scan-performance-20261120,f118c42236ab46d0d7bddcdbfdf8c9c5e16cab5e,signed at tip,1,1,9.0.23,9.0.23,14614433105
+v9023-working-range-execution-range-20261120,bbd427d6659caf957d1136cb85bf17e0b1a50642,signed at tip,2,4,9.0.23,9.0.23,14615004751 14615339427
+v9024-fixed-entry-timing-peak-safety-20261120,9a1859c662427efb66007c6b4053f05951efd86d,signed at tip,2,2,9.0.24,9.0.24,14620098566 14620701036
+v9025-working-range-always-visible-us-readonly-research,2c87a752f4f9be9134b515715f97232f14dcea6d,signed at tip,2,3,9.0.25,9.0.25,14635780878 14635956059
+v9026-independent-fixed-working-range-minus1-opening-watch,5582c093147ab768a147c7283f7f5a473bf3a501,signed at tip,2,2,9.0.26,9.0.26,14654130333 14654210303
+v9026-working-range-independent-opening-momentum-20261120,608de4283e398ca002f244904ef5a3bae7d75d8e,signed at tip,1,4,9.0.26,9.0.26,14650347005
+v9027-fixed-performance-safety-candidate,686f9c960f3ff1f95b99a06ae4a615c5c11991e4,no signed match,0,0,,,
+v9028-manual-nse-alpha-fixed-trail,b82018e18cb1d1a1b5d96ade0aa2d10c74c81c94,no signed match,0,0,,,
+v9029-manual-buy-sell-intraday-short-candidate,02369052003c56069c6a438c3a075cafb3cc2d66,no signed match,0,0,,,
+v9030-all-engines-mis-intraday-candidate,98871379f6bcd95fcf191fc91dfa15e88b886f0c,no signed match,0,0,,,
+v9031-safe-reconciliation-api-test-20261121,94e96b1378058c6689eeae9293c6a531218a5830,no signed match,0,0,,,
+v9032-suhas-shree-manual-long-short-20261121,31988964a5e6d6da9369acc10b2ce6d8171b3dd6,no signed match,0,0,,,
+v9033-large-cap-equity-six-month-low-20261122,c9ebc38de41ab2838fc530a81369f9d975bf3e37,signed at tip,1,4,9.0.33,9.0.33,14747534158
+v9033-largecap-6month-low-eod-20261122,bf4d22ee40d944f86d6e1c0311b83d38dcde0010,signed at tip,1,15,9.0.33,9.0.33,14755726627
+v9034-multify-ui-6m-on-demand-20261122,37f42948c238cac77299ebec3f2b4ef02d860b82,signed at tip,1,1,9.0.34,9.0.34,14761210462
+v9035-phayra-ui-6m-on-demand-20261122,f10a6c23eaf9c542507898ed161768c2d9891d9e,signed at tip,1,1,9.0.35,9.0.35,14761824104
+v9036-phayra-3m-6m-lows-20261122,0035a7a5b59ce4fe1b8f33d00e8a03bbaad2b6da,signed at tip,1,2,9.0.36,9.0.36,14763319065
+v9037-phayra-prior-low-screen-20261122,a6a240f90049b367f257f65ad3ca062d8f9a6d5e,signed at tip,1,1,9.0.37,9.0.37,14763912938
+v9038-phayra-market-cap-badges-20261122,ea926f731f10c9352433152a3f3af68a1170391a,signed at tip,1,5,9.0.38,9.0.38,14765892324
+v9039-api-reliability-20261123,df031613ff70a5e6e06cd134c7606577dcffe2e2,signed at tip,1,4,9.0.39,9.0.39,14793456578
+v9040-beta-detail-capacity-20261123,4e184e07ab1df1b0047bd3893d427f49cb9ea02f,signed at tip,1,4,9.0.40,9.0.40,14799589064
+v9041-fixed-safety-reliability-20261123,9753e3a05246b8e18d67d646378de01c1a2edd19,signed at tip,2,11,9.0.41,9.0.41,14834681291 14835250957
+v9042-large-swing-low-pe-research-20261123,bedc38ab69ae96ca906da35d8c21276646446613,signed at tip,2,5,9.0.42,9.0.42,14837027307 14837232289
+v9043-large-watch-learning-20261123,a651c4147ffb4a839bbe02c51174633bc6a1768f,signed at tip,2,5,9.0.43,9.0.43,14837699979 14840161188
+v9044-adaptive-lows-support-20261123,c07d10558d79d0b39ee9a2325e82973f3d0a9d15,signed at tip,2,4,9.0.44,9.0.44,14843631666 14844025968
+v9045-amfi-candle-validation-20261124,ca5fd3321ae068a23095890b79dcd23154ec8f9e,signed at tip,2,2,9.0.45,9.0.45,14896561755 14896820846
+v9046-institutional-intelligence-20261124,01fe872929f941b8a1cc882e1d1c1c9c9e09c56f,signed at tip,2,2,9.0.46,9.0.46,14900974517 14902540367
+v9047-institutional-history-hourly-20261124,c73755439d35929de01470e5c38161a317e824b0,signed at tip,2,2,9.0.47,9.0.47,14913362776 14914357048
+v9048-disclosure-coverage-low-audit-20261124,a5c59d9b0c0dc43e21175cebc8df65dd48f6cd3c,signed at tip,2,3,9.0.48,9.0.48,14937472607 14938626455
+v9048-institutional-unclassified-cap-diagnostics-20261124,13983f27598bc6b9e857ceffe01abe1e5f72158d,signed at tip,2,3,9.0.48,9.0.48,14937042169 14937181885
+v9049-research-clarity-audit-20261124,7b7d2af2ca23e5269c773507ba5bd8e508908f16,signed at tip,1,1,9.0.49,9.0.49,14939486475
+v9050-master-session-validation-20261124,6c2dc7daba4de29f6e53c66c4f1c60ab6a9d16bc,signed at tip,1,1,9.0.50,9.0.50,14938743306
+v9051-archive-resilience-20261124,018cb721377bbdae0800c4a4ffac18dd4b91fccf,signed at tip,1,1,9.0.51,9.0.51,14942779997
+v9051-nse-archive-recovery-20261124,4d7b9dab72795d015adae5bf991c761ec4a063fd,no signed match,0,0,,,
+v9052-research-recovery-reliability-20261125,8f78ad4e96b1697013153838df0dfea218eed658,signed at tip,1,6,9.0.52,9.0.52,14987217375
+v9053-diagnostic-export-recovery-20261125,489c68b511031a784260b0b3cf766ccec6b7c388,signed at tip,1,1,9.0.53,9.0.53,15013421371
+v9054-consolidated-research-20261125,b9ae4948f85f8c5cb82fd63d94672f05730af358,signed at tip,1,8,9.0.54,9.0.54,15032977673
+v9054-research-automation-cap-filters-20261125,489c68b511031a784260b0b3cf766ccec6b7c388,signed at tip,1,0,9.0.53,,15013421371
+v9055-low-discovery-net-flow-20261125,9adb5a963b4925e89d532486d35478bfe73db944,signed at tip,1,1,9.0.55,9.0.55,15035184246
+v9056-ownership-intelligence-20261125,d4a7520914dbad8326389e368f5061675708a475,signed at tip,1,1,9.0.56,9.0.56,15037656056
+v9057-performance-checkpoints-20261126,cf8bed0eca1e4c2b66e8a0359c3c1278c12d468d,signed at tip,1,9,9.0.57,9.0.57,15101402746
+v9057-performance-evidence-20261126,5c7badfb56409870cb03a3062ebd5872aac883ee,signed at tip,1,1,9.0.57,9.0.57,15102247382
+v9058-news-portfolio-intelligence-20261126,d3ebb9bb9a534c7b41c77561815d9b832a145c84,signed at tip,1,1,9.0.58,9.0.58,15134243169
+v9059-portfolio-shadow-20261127,11a5803c99ce3c0f59c260f838992b5935c6510c,signed at tip,1,1,9.0.59,9.0.59,15172740350
+v9060-reliability-recovery-20261127,a8dfdfbd12c7dde5925b6b888cd311d3346f4142,signed at tip,2,2,9.0.60,9.0.60,15188007198 15406724686
+v9061-reliability-intelligence-20261130,d22d888e83a3bc9af2241ae36f7a9103d0bc5520,signed at tip,1,1,9.0.61,9.0.61,15458014240
+v9062-single-api-performance-20261208,23a995722643825a15e0ee86f9fe8c1749bec549,signed at tip,1,1,9.0.62,9.0.62,16180342082
+v9063-material-ui-20261208,23d2c80dd8ce58447e4e915b24f07a2f04230a6d,signed at tip,1,2,9.0.63,9.0.63,16180599247
+v9064-scan-reliability-evidence-integrity-20261209,081121006a43f9c7f984bc715a186a9f19e63271,signed at tip,1,2,9.0.64,9.0.64,16286856655
+v9065-compact-price-cards-20261209,eb0f35e47430a5dd05d34060d9f60f7b17414271,signed at tip,1,1,9.0.65,9.0.65,16304653858
+v9066-entry-references-20261209,5b88708ea99b3b262f933f22b59d707163d4e432,signed at tip,1,2,9.0.66,9.0.66,16307245043
+v9067-evidence-continuity-20261210,0745c9ea63d0fbe37d88da50935609f05293ca7a,signed at tip,1,1,9.0.67,9.0.67,16418988610
+v9068-swing-market-context-20261210,b0ae0f99bb8a074fc75a961e118cc3fba716bf97,signed at tip,1,1,9.0.68,9.0.68,16428997276
+v9069-section-outcomes-20261211,d092de7572c02442ec7adfbf9e1edb89b0a35ade,signed at tip,1,1,9.0.69,9.0.69,16486253663
+v9069-unified-outcome-intelligence-20261210,20010d8afb6c5af6cd1afe50e8d935b0a84d03e9,no signed match,0,0,,,
+v9070-p0-p3-working-range-research-20261211,5e08d8d3ddda018228ddd71978e87cb5c6d5bc06,signed at tip,2,2,9.0.70,9.0.70,16518728878 16519984143
+v9071-daily-top-five-research-20261211,68d37a954cc62c92aaf834202c3a745d3bef59ee,signed at tip,1,6,9.0.71,9.0.71,16542137477
+v9072-project-learning-benchmark-20261211,c3cb6f008e6e73900ad23b6b96c6974c4aeaafaf,no signed match,0,0,,,
+v9073-replay-learning-gate-fix-20261211,229f769ad27ca41989381d0cc5c0efdb8aff14c1,no signed match,0,0,,,
+v9074-historical-learning-register-20261211,967340886819e5f9342284ab8cb290436e8252ed,no signed match,0,0,,,
+v9075-replay-tests-in-learning-gate-20261211,d0e4a2070582d61061e4e3d8a424d1988bf6d58d,no signed match,0,0,,,
+v9076-strategy-source-lock-20261211,9d2c5f0ca23f3b621da624adbb5b50e5dd5ecde4,no signed match,0,0,,,
+v9077-permanent-governance-20261211,7d5aca4debd33c812425021a96d6e378c32f6087,no signed match,0,0,,,
+v9078-intelligence-preview-20261211,e7557e38eea1ac2c750009c1b2d353346488b4a5,signed at tip,1,1,9.0.78,9.0.78,16545265501
+v9079-performance-research-validation-20261214,7290872596db162688f89c1f5808c9b6572ea317,signed at tip,1,2,9.0.79,9.0.79,16754363155
+v9080-candle-research-20261214,2f647b3aca9b44284720266e19a1d2a2cd20e68b,no signed match,0,0,,,
+v9081-candle-news-research-20261214,ad239c9edcf9b3648d45caf37ad73a43f3e1b158,signed at tip,1,1,9.0.81,9.0.81,16758957415
+v9082-swing-entry-alert-research-20261214,052ca113bb1eb2cb625f1c0d88d4f16674f91fff,signed at tip,1,4,9.0.82,9.0.82,16784606934
+v9083-evidence-reliability-20261215,5f92821105c605aae41225a0e04e83f00a7c1926,signed at tip,1,2,9.0.83,9.0.83,16861788240
+v9084-range-alert-research-20261215,0fc054f2ffc2884815d2a53154de563eb8bb2001,signed at tip,1,1,9.0.84,9.0.84,16854636961
+v9084-reliability-performance-20261215,88a9fb8645830f9e38b7efd06e52f3feb3c76125,signed at tip,1,1,9.0.84,9.0.84,16862778580
+v9085-candle-independent-intelligence-20261215,a98238d614c9932fa4611193dc6b6618b5c06c72,signed at tip,1,1,9.0.85,9.0.85,16887795809
+v9086-candle-history-benchmarks-20261215,7acc93a1593109328dab685a8dc6c6c6fb7978f5,signed at tip,1,1,9.0.86,9.0.86,16893198649
+v9087-manual-trade-portfolio-20261215,cd41c45af48376cc0a36984f24f15cb481b72d73,signed at tip,1,1,9.0.87,9.0.87,16897870808
+v9087-portfolio-display-clarity-20261215,73eefd241893ee30527193c539b5656f94fa5de7,no signed match,0,0,,,
+v10000-clarity-independent-intelligence-20261215,fbdd99fa7ced8d18f1d41675ff97664b287db7e5,signed at tip,1,1,10.0.0,10.0.0,16901021198
+v10001-research-continuity-20261215,282b60d925878b202031d9b21061fd2b53bc13ea,signed at tip,1,1,10.0.1,10.0.1,16902551016
+v10002-morning-auth-20261215,6eed6635be818dc039aad0f8ab0b3a1c60003bb2,signed at tip,1,2,10.0.2,10.0.2,16909665468
+v10003-portfolio-clarity-20261215,b30528bd49a075839c5e4a35d0140a84f6b0fa53,signed at tip,1,7,10.0.3,10.0.3,16908787153
+v10003-portfolio-research-20261215,b5f8d05a3a87da2357ff855476acab4e08443287,signed at tip,1,1,10.0.3,10.0.3,16911257097
+v10004-fixed-immediate-display-20261216,a1b19d228d1e95d1c644d77d0a8cb15ecd88908b,signed at tip,1,1,10.0.4,10.0.4,16961713159
+v10005-fixed-timing-shadow-20261216,90d777acc2b63f16ff4dba8971ce2cd04935a7a5,signed at tip,1,1,10.0.5,10.0.5,16962449228
+v10006-alpha-only-research-20261216,b4d14d0385783a6e7b029e5d8a8394c737381475,signed at tip,1,1,10.0.6,10.0.6,16962999598
+v10007-one-side-candle-20261216,3fd00e59f573f83a406207ea916fac6425d6b176,signed at tip,1,1,10.0.7,10.0.7,16967041332
+v10008-idle-polling-20261216,8b11bf07a24d00de371a2200c9379cdf456fd2b5,signed at tip,1,11,10.0.8,10.0.8,16974812281
+v10009-consolidated-20261216,fb9a2e1df16212ecb72f1e9f276f71f76554cf0a,signed at tip,1,1,10.0.9,10.0.9,16976390062

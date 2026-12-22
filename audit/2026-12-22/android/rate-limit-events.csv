@@ -1,0 +1,30 @@
+time_ist,version_or_baseline,account,endpoint_or_type,recorded_load,count_basis,cooldown_s,retry_after,prior_gap_ms,parallel_at_start,reported_effect,source
+12:25:01,8.3.8,Alpha,quote,45,recorded previous minute,600,unknown,,unknown,unverified,Update-stop-loss-and-orders.txt
+09:42,9.0.11,Beta,Live,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
+09:57,9.0.11,Beta,Live,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
+10:13,9.0.11,Alpha,Live,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
+10:21,9.0.11,Beta,Live,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
+10:27,9.0.11,Alpha,Live,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
+10:28,9.0.11,Alpha,Non-trading,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
+10:46,9.0.11,Alpha,Non-trading,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
+10:47,9.0.11,Alpha,Live,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
+10:52,9.0.11,Beta,Live,,,,unknown,,unknown,later deferrals reported around 10:55,Update-Univest-Auto-Buy.txt
+2026-11-23 11:30:08,9.0.39,Alpha,LTP,37,live 60s including rejection,90,unknown,,unknown,unverified,Fix-Alignment-And-Scan-Button.txt
+2026-11-23 11:35:03,9.0.39,Beta,LTP,16,live 60s including rejection,90,unknown,,unknown,unverified,Fix-Alignment-And-Scan-Button.txt
+2026-11-23 11:36:23,9.0.39,Alpha,LTP,57,live 60s including rejection,300,unknown,,unknown,unverified,Fix-Alignment-And-Scan-Button.txt
+2026-12-11 10:14:32.021,9.0.69,Alpha,/v1/live-data/ltp,27,category 60s,90,absent,597,unknown,unverified,api-429-events.csv
+2026-12-11 11:04:06.685,9.0.69,Alpha,/v1/live-data/quote,73,category 60s,300,absent,81,unknown,unverified,api-429-events.csv
+2026-12-11 14:52:21.325,9.0.69,Alpha,/v1/holdings/user,4,category 60s,90,absent,676,unknown,unverified,api-429-events.csv
+2026-12-15 09:20:12,9.0.81,Alpha,LTP,26,prior 60s,90,absent,,none observed,unverified,v9.0.81-2026-12-15-partial.md
+2026-12-15 09:28:18,9.0.81,Alpha,LTP,39,prior 60s,300,absent,,none observed,unverified,v9.0.81-2026-12-15-partial.md
+2026-12-15 09:59:01,9.0.81,Alpha,LTP,21,prior 60s,900,absent,,none observed,unverified,v9.0.81-2026-12-15-partial.md
+2026-12-15 09:59:03,9.0.81,Alpha,GTT/order advance list,9,prior 60s,90,absent,,none observed,unverified,v9.0.81-2026-12-15-partial.md
+2026-12-15 12:53:26,9.0.83,Alpha,history,76/13,prior account/category 60s,90,absent,,unknown,unverified,v9.0.83-2026-12-15-afternoon.md
+2026-12-15 12:53:26,9.0.83,Alpha,quote,77/60,prior account/category 60s,90,absent,,one other in flight at quote start,unverified,v9.0.83-2026-12-15-afternoon.md
+2026-12-15 13:29:51,9.0.83,Alpha,quote,70/58,prior account/category 60s,300,absent,,unknown,unverified,v9.0.83-2026-12-15-afternoon.md
+2026-12-15 13:38:38,9.0.83,Alpha,LTP,59/56,prior account/category 60s,900,absent,,unknown,unverified,v9.0.83-2026-12-15-afternoon.md
+2026-12-15 14:16:32,9.0.83,Alpha,LTP,44/41,prior account/category 60s,900,absent,,unknown,unverified,v9.0.83-2026-12-15-afternoon.md
+2026-12-16 11:16:15,pre-10.0.8,Alpha,LTP,55,prior LTP 60s,,absent,1000,unknown,later sweep duration increased,v10.0.8-idle-polling-baseline.md
+2026-12-16 11:26:42,pre-10.0.8,Alpha,LTP,20,prior LTP 60s,,absent,1702,unknown,later sweep duration increased,v10.0.8-idle-polling-baseline.md
+2026-12-16 12:17:55,pre-10.0.8,Alpha,LTP,27,prior LTP 60s,,absent,2249,unknown,later sweep duration increased,v10.0.8-idle-polling-baseline.md
+2026-12-16 12:29:53,pre-10.0.8,Alpha,LTP,14,prior LTP 60s,,absent,4310,unknown,last sweep aborted,v10.0.8-idle-polling-baseline.md
