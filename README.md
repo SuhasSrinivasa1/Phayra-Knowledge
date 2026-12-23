@@ -6,7 +6,7 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 [Evidence still needed](audit/2026-12-22/missing.md) · [Acceptance and platform parity](audit/2026-12-22/acceptance.md) · [Dated changes and maintenance](audit/2026-12-22/changes.md) · [Snapshot checksums](audit/2026-12-22/manifest.csv)
 
-**Latest Mac patch** · [v10.1.21 TEST · Bash checks and research recovery, Mac confirmation pending](updates/2026-12-23-v10121-mac-recovery.md)
+**Latest Mac patch** · [v10.1.21 TEST · Mac preview passed, installation pending](updates/2026-12-23-v10121-mac-recovery.md#mac-preview-on-23-december)
 
 **Last confirmed Mac installation** · [v10.1.19 · 33 designs preserved, 4,698 dated items and 3,476 corrections](updates/2026-12-23-v10120-bse-research.md#mac-observations-on-v10119) · [Working Range replay history](updates/2026-12-22-v10116-range-replay.md)
 
