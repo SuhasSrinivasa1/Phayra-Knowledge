@@ -6,9 +6,9 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 [Evidence still needed](audit/2026-12-22/missing.md) · [Acceptance and platform parity](audit/2026-12-22/acceptance.md) · [Dated changes and maintenance](audit/2026-12-22/changes.md) · [Snapshot checksums](audit/2026-12-22/manifest.csv)
 
-**Latest Mac patch** · [v10.1.18 TEST · large exchange feeds, verified standalone access, installed service check pending](updates/2026-12-23-v10118-large-feeds.md)
+**Latest Mac patch** · [v10.1.19 TEST · exchange publication times and recovery, Mac check pending](updates/2026-12-23-v10119-exchange-time.md)
 
-**Last confirmed Mac installation** · [v10.1.16 · 30 evaluated, zero skipped, one unvalidated hypothesis](updates/2026-12-23-v10117-news-recovery.md#confirmed-mac-installation) · [Working Range replay history](updates/2026-12-22-v10116-range-replay.md)
+**Last confirmed Mac installation** · [v10.1.18 · 33 preserved designs, three connected feeds, 2,459 verified mappings](updates/2026-12-23-v10119-exchange-time.md#mac-observations-on-v10118) · [Working Range replay history](updates/2026-12-22-v10116-range-replay.md)
 
 **Pre-upgrade website evidence** · [22 December, 17:44 IST — session coverage, model results and strategy tests](updates/2026-12-22-session-review.md)
 
