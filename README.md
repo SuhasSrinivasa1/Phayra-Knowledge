@@ -6,13 +6,13 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 [Evidence still needed](audit/2026-12-22/missing.md) · [Acceptance and platform parity](audit/2026-12-22/acceptance.md) · [Dated changes and maintenance](audit/2026-12-22/changes.md) · [Snapshot checksums](audit/2026-12-22/manifest.csv)
 
-**Latest Mac patch** · [v10.1.24 TEST · service startup and rollback verification, Mac check pending](updates/2026-12-23-v10124-startup-check.md)
+**Latest Mac patch** · [v10.1.24 TEST · Mac preview passed 440 tests, installation pending](updates/2026-12-23-v10124-startup-check.md)
 
-**Previous attempt** · [v10.1.23 · Fixed, news, events and institutional disclosures · switch failed after successful backup and replay, previous restart unconfirmed](updates/2026-12-23-v10123-market-desk.md)
+**Previous attempt** · [v10.1.23 · Fixed, news, events and institutional disclosures · switch failed after successful backup and replay, previous service verified on 24 December](updates/2026-12-23-v10123-market-desk.md)
 
 **Also included** · [v10.1.22 TEST · agent rejection diagnostics and document priority fix, Mac check pending](updates/2026-12-23-v10122-agent-review.md)
 
-**Last confirmed Mac installation** · [v10.1.21 · 33 designs replayed, 251 research links across 200 equities](updates/2026-12-23-v10121-mac-recovery.md#mac-installation-on-23-december) · [Prior v10.1.19 installation](updates/2026-12-23-v10120-bse-research.md#mac-observations-on-v10119) · [Working Range replay history](updates/2026-12-22-v10116-range-replay.md)
+**Last confirmed Mac installation** · [v10.1.21 running · 7 authenticated checks on 24 December](updates/2026-12-23-v10124-startup-check.md#mac-preview-and-recovery-check-on-24-december-2026) · [v10.1.21 · 33 designs replayed, 251 research links across 200 equities](updates/2026-12-23-v10121-mac-recovery.md#mac-installation-on-23-december) · [Prior v10.1.19 installation](updates/2026-12-23-v10120-bse-research.md#mac-observations-on-v10119) · [Working Range replay history](updates/2026-12-22-v10116-range-replay.md)
 
 **Pre-upgrade website evidence** · [22 December, 17:44 IST — session coverage, model results and strategy tests](updates/2026-12-22-session-review.md)
 
