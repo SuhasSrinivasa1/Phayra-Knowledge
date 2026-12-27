@@ -6,7 +6,7 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 [Evidence still needed](audit/2026-12-22/missing.md) · [Acceptance and platform parity](audit/2026-12-22/acceptance.md) · [Dated changes and maintenance](audit/2026-12-22/changes.md) · [Snapshot checksums](audit/2026-12-22/manifest.csv)
 
-**Latest Mac patch** · [v10.1.28 · packaged · morning verification, daily long and short research, event dates and weekly evidence](updates/2026-12-27-v10128-session-board.md)
+**Latest Mac patch** · [v10.1.28 · installed · daily research and event calendar · 28 December verification scheduled, live buys off](updates/2026-12-27-v10128-session-board.md#mac-installation-on-27-december-2026)
 
 **Previous Mac patch** · [v10.1.27 · installed · instrument download and Alpha verification passed · next session pending](updates/2026-12-27-v10127-instruments.md)
 
@@ -20,7 +20,9 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 **Also included** · [v10.1.22 TEST · agent rejection diagnostics and document priority fix, Mac check pending](updates/2026-12-23-v10122-agent-review.md)
 
-**Last confirmed Mac installation** · [v10.1.27 · 603 tests, 18 authenticated checks, 33 designs evaluated, no skips](updates/2026-12-27-v10127-instruments.md#mac-installation-on-27-december-2026)
+**Last confirmed Mac installation** · [v10.1.28 · 654 tests, 20 authenticated checks, 33 saved designs replayed](updates/2026-12-27-v10128-session-board.md#mac-installation-on-27-december-2026)
+
+[21–24 December research counts and morning Range evidence](updates/2026-12-27-v10128-session-board.md#weekly-evidence-from-the-mac)
 
 **Earlier Mac verifications** · [v10.1.21 running · 7 authenticated checks on 24 December](updates/2026-12-23-v10124-startup-check.md#mac-preview-and-recovery-check-on-24-december-2026) · [v10.1.21 · 33 designs replayed, 251 research links across 200 equities](updates/2026-12-23-v10121-mac-recovery.md#mac-installation-on-23-december) · [Prior v10.1.19 installation](updates/2026-12-23-v10120-bse-research.md#mac-observations-on-v10119) · [Working Range replay history](updates/2026-12-22-v10116-range-replay.md)
 
