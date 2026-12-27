@@ -6,9 +6,11 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 [Evidence still needed](audit/2026-12-22/missing.md) · [Acceptance and platform parity](audit/2026-12-22/acceptance.md) · [Dated changes and maintenance](audit/2026-12-22/changes.md) · [Snapshot checksums](audit/2026-12-22/manifest.csv)
 
-**Latest Mac patch** · [v10.1.27 · installed · instrument download and Alpha verification passed · next session pending](updates/2026-12-27-v10127-instruments.md)
+**Latest Mac patch** · [v10.1.28 · packaged · morning verification, daily long and short research, event dates and weekly evidence](updates/2026-12-27-v10128-session-board.md)
 
-**Previous Mac patch** · [v10.1.26 · installed · Alpha stopped at the public instrument download](updates/2026-12-27-v10126-alpha-margin.md)
+**Previous Mac patch** · [v10.1.27 · installed · instrument download and Alpha verification passed · next session pending](updates/2026-12-27-v10127-instruments.md)
+
+**Earlier Mac patch** · [v10.1.26 · installed · Alpha stopped at the public instrument download](updates/2026-12-27-v10126-alpha-margin.md)
 
 **Earlier Mac patch** · [v10.1.25 · installed · session restored manually · cash check blocked by field mismatch](updates/2026-12-27-v10125-range-window.md)
 
