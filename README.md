@@ -1,12 +1,14 @@
 # Phayra-Knowledge
 
-**Multify Trader Pro and Phayra · 26 December 2026**
+**Multify Trader Pro and Phayra · 27 December 2026**
 
 This is the project index on [handoff-2026-12-22-gpt6-transition](https://github.com/SuhasSrinivasa1/Phayra-Knowledge/tree/handoff-2026-12-22-gpt6-transition). The active development track is **Phayra website and Mac research**. Android retains its own version history, trading decisions, operating constraints and release gates. The current review covers accessible evidence. Android device history, full conversations and sustained live runtime checks remain open.
 
 [Evidence still needed](audit/2026-12-22/missing.md) · [Acceptance and platform parity](audit/2026-12-22/acceptance.md) · [Dated changes and maintenance](audit/2026-12-22/changes.md) · [Snapshot checksums](audit/2026-12-22/manifest.csv)
 
-**Latest Mac patch** · [v10.1.24 TEST · installed and serving, live scan checks pending](updates/2026-12-23-v10124-startup-check.md)
+**Latest Mac patch** · [v10.1.25 candidate · Working Range MIS settings · live entries off by default · Mac and broker acceptance pending](updates/2026-12-27-v10125-range-window.md)
+
+**Previous Mac patch** · [v10.1.24 TEST · installed and serving, live scan checks pending](updates/2026-12-23-v10124-startup-check.md)
 
 **Previous attempt** · [v10.1.23 · Fixed, news, events and institutional disclosures · switch failed after successful backup and replay, previous service verified on 24 December](updates/2026-12-23-v10123-market-desk.md)
 
