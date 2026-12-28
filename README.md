@@ -8,9 +8,11 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 **Standing order rule** · [All orders must use NSE. No BSE or other exchange fallback.](decisions/2026-12-28-nse-only-execution.md)
 
-**Latest Mac patch** · [v10.1.30 · installed · NSE financials and BSE reference renewal](updates/2026-12-28-v10130-exchanges.md#mac-installation-on-28-december-2026)
+**Latest Mac patch** · [v10.1.31 · packaged, installation pending · daily checks, Trading Command Center and local learning](updates/2026-12-28-v10131-command.md)
 
-**Previous Mac patch** · [v10.1.29 · installed · research evidence and coverage](updates/2026-12-28-v10129-evidence.md#mac-installation-on-28-december-2026)
+**Previous Mac patch** · [v10.1.30 · installed · NSE financials and BSE reference renewal](updates/2026-12-28-v10130-exchanges.md#mac-installation-on-28-december-2026)
+
+**Earlier Mac patch** · [v10.1.29 · installed · research evidence and coverage](updates/2026-12-28-v10129-evidence.md#mac-installation-on-28-december-2026)
 
 **Earlier Mac patch** · [v10.1.28 · installed · daily research and event calendar · 28 December verification scheduled, live buys off](updates/2026-12-27-v10128-session-board.md#mac-installation-on-27-december-2026)
 
