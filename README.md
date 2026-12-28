@@ -6,9 +6,11 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 [Evidence still needed](audit/2026-12-22/missing.md) · [Acceptance and platform parity](audit/2026-12-22/acceptance.md) · [Dated changes and maintenance](audit/2026-12-22/changes.md) · [Snapshot checksums](audit/2026-12-22/manifest.csv)
 
-**Latest Mac patch** · [v10.1.29 · packaged, installation pending · research evidence and coverage](updates/2026-12-28-v10129-evidence.md)
+**Latest Mac patch** · [v10.1.30 · packaged, installation pending · NSE financials and BSE renewal](updates/2026-12-28-v10130-exchanges.md)
 
-**Previous Mac patch** · [v10.1.28 · installed · daily research and event calendar · 28 December verification scheduled, live buys off](updates/2026-12-27-v10128-session-board.md#mac-installation-on-27-december-2026)
+**Previous Mac patch** · [v10.1.29 · installed · research evidence and coverage](updates/2026-12-28-v10129-evidence.md#mac-installation-on-28-december-2026)
+
+**Earlier Mac patch** · [v10.1.28 · installed · daily research and event calendar · 28 December verification scheduled, live buys off](updates/2026-12-27-v10128-session-board.md#mac-installation-on-27-december-2026)
 
 **Earlier Mac patch** · [v10.1.27 · installed · instrument download and Alpha verification passed · next session pending](updates/2026-12-27-v10127-instruments.md)
 
@@ -22,7 +24,7 @@ This is the project index on [handoff-2026-12-22-gpt6-transition](https://github
 
 **Also included** · [v10.1.22 TEST · agent rejection diagnostics and document priority fix, Mac check pending](updates/2026-12-23-v10122-agent-review.md)
 
-**Last confirmed Mac installation** · [v10.1.28 · 654 tests, 20 authenticated checks, 33 saved designs replayed](updates/2026-12-27-v10128-session-board.md#mac-installation-on-27-december-2026)
+**Last confirmed Mac installation** · [v10.1.29 · 722 tests, 20 authenticated checks, 33 saved designs replayed](updates/2026-12-28-v10129-evidence.md#mac-installation-on-28-december-2026)
 
 [21–24 December research counts and morning Range evidence](updates/2026-12-27-v10128-session-board.md#weekly-evidence-from-the-mac)
 
