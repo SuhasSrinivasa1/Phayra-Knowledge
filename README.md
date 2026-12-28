@@ -1,14 +1,16 @@
 # Phayra-Knowledge
 
-**Multify Trader Pro and Phayra · 27 December 2026**
+**Multify Trader Pro and Phayra · 28 December 2026**
 
 This is the project index on [handoff-2026-12-22-gpt6-transition](https://github.com/SuhasSrinivasa1/Phayra-Knowledge/tree/handoff-2026-12-22-gpt6-transition). The active development track is **Phayra website and Mac research**. Android retains its own version history, trading decisions, operating constraints and release gates. The current review covers accessible evidence. Android device history, full conversations and sustained live runtime checks remain open.
 
 [Evidence still needed](audit/2026-12-22/missing.md) · [Acceptance and platform parity](audit/2026-12-22/acceptance.md) · [Dated changes and maintenance](audit/2026-12-22/changes.md) · [Snapshot checksums](audit/2026-12-22/manifest.csv)
 
-**Latest Mac patch** · [v10.1.28 · installed · daily research and event calendar · 28 December verification scheduled, live buys off](updates/2026-12-27-v10128-session-board.md#mac-installation-on-27-december-2026)
+**Latest Mac patch** · [v10.1.29 · packaged, installation pending · research evidence and coverage](updates/2026-12-28-v10129-evidence.md)
 
-**Previous Mac patch** · [v10.1.27 · installed · instrument download and Alpha verification passed · next session pending](updates/2026-12-27-v10127-instruments.md)
+**Previous Mac patch** · [v10.1.28 · installed · daily research and event calendar · 28 December verification scheduled, live buys off](updates/2026-12-27-v10128-session-board.md#mac-installation-on-27-december-2026)
+
+**Earlier Mac patch** · [v10.1.27 · installed · instrument download and Alpha verification passed · next session pending](updates/2026-12-27-v10127-instruments.md)
 
 **Earlier Mac patch** · [v10.1.26 · installed · Alpha stopped at the public instrument download](updates/2026-12-27-v10126-alpha-margin.md)
 
